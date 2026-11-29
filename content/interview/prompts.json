@@ -1,240 +1,638 @@
 [
-  {
-    "id": "i-001",
-    "category": "Parcours personnel",
-    "question": "Pouvez-vous vous présenter ?",
-    "tips": [
-      "Restez simple : nom, âge, situation familiale, métier.",
-      "Parlez calmement, avec vos propres mots.",
-      "Vos réponses doivent correspondre à votre dossier."
-    ],
-    "sampleAnswerOutline": [
-      "Qui vous êtes",
-      "Depuis quand vous vivez en France",
-      "Votre situation actuelle (travail, famille)"
-    ],
-    "origin": "custom",
-    "needs_review": true,
-    "sources": []
-  },
-  {
-    "id": "i-002",
-    "category": "Parcours personnel",
-    "question": "Depuis quand vivez-vous en France et pourquoi êtes-vous venu(e) ?",
-    "tips": [
-      "Donnez les dates principales sans hésiter : relisez votre dossier avant l'entretien.",
-      "Soyez honnête : l'agent a votre dossier sous les yeux."
-    ],
-    "sampleAnswerOutline": [
-      "Date d'arrivée",
-      "Raison de l'arrivée",
-      "Étapes importantes depuis"
-    ],
-    "origin": "custom",
-    "needs_review": true,
-    "sources": []
-  },
-  {
-    "id": "i-003",
-    "category": "Parcours personnel",
-    "question": "Quel est votre métier ? Comment se passe votre travail ?",
-    "tips": [
-      "Décrivez concrètement ce que vous faites.",
-      "Vous pouvez parler de vos projets professionnels."
-    ],
-    "sampleAnswerOutline": [
-      "Votre poste et votre employeur",
-      "Ce que vous faites au quotidien",
-      "Vos projets"
-    ],
-    "origin": "custom",
-    "needs_review": true,
-    "sources": []
-  },
-  {
-    "id": "i-004",
-    "category": "Motivation",
-    "question": "Pourquoi souhaitez-vous devenir français(e) ?",
-    "tips": [
-      "C'est souvent la question la plus importante : préparez-la, mais ne la récitez pas.",
-      "Parlez de votre attachement à la France et à ses valeurs, avec des exemples de votre vie."
-    ],
-    "sampleAnswerOutline": [
-      "Votre lien avec la France",
-      "Ce que la nationalité représente pour vous",
-      "Un exemple concret"
-    ],
-    "origin": "custom",
-    "needs_review": true,
-    "sources": []
-  },
-  {
-    "id": "i-005",
-    "category": "Motivation",
-    "question": "Que représente pour vous la nationalité française ?",
-    "tips": [
-      "Évitez les réponses purement pratiques (passeport, démarches).",
-      "Parlez des droits et aussi des devoirs du citoyen."
-    ],
-    "sampleAnswerOutline": [
-      "Des droits (par exemple voter)",
-      "Des devoirs",
-      "Un sentiment d'appartenance"
-    ],
-    "origin": "custom",
-    "needs_review": true,
-    "sources": []
-  },
-  {
-    "id": "i-006",
-    "category": "Valeurs de la République",
-    "question": "Quelle est la devise de la République ? Que signifie-t-elle pour vous ?",
-    "tips": [
-      "Révisez ce thème dans le Livret du citoyen 2026.",
-      "Illustrez chaque mot par un exemple de la vie quotidienne."
-    ],
-    "sampleAnswerOutline": [
-      "Citer la devise",
-      "Expliquer chaque mot simplement",
-      "Un exemple pour chacun"
-    ],
-    "origin": "custom",
-    "needs_review": true,
-    "sources": []
-  },
-  {
-    "id": "i-007",
-    "category": "Valeurs de la République",
-    "question": "Que signifie pour vous la laïcité ?",
-    "tips": [
-      "Révisez la définition dans le Livret du citoyen 2026.",
-      "Donnez un exemple concret (école, services publics)."
-    ],
-    "sampleAnswerOutline": [
-      "Une définition simple",
-      "Ce que cela garantit",
-      "Un exemple"
-    ],
-    "origin": "custom",
-    "needs_review": true,
-    "sources": []
-  },
-  {
-    "id": "i-008",
-    "category": "Valeurs de la République",
-    "question": "Que pensez-vous de l'égalité entre les femmes et les hommes ?",
-    "tips": [
-      "Répondez avec sincérité et avec des exemples (travail, famille, droits).",
-      "Révisez ce thème dans le Livret du citoyen 2026."
-    ],
-    "sampleAnswerOutline": [
-      "Votre position",
-      "Ce que dit la loi (voir le Livret)",
-      "Un exemple de votre vie"
-    ],
-    "origin": "custom",
-    "needs_review": true,
-    "sources": []
-  },
-  {
-    "id": "i-009",
-    "category": "Droits et devoirs",
-    "question": "Pouvez-vous citer des droits et des devoirs du citoyen français ?",
-    "tips": [
-      "Préparez deux ou trois exemples de chaque.",
-      "La Charte des droits et devoirs du citoyen français est une bonne base."
-    ],
-    "sampleAnswerOutline": [
-      "Deux ou trois droits",
-      "Deux ou trois devoirs",
-      "Pourquoi ils vont ensemble"
-    ],
-    "origin": "custom",
-    "needs_review": true,
-    "sources": []
-  },
-  {
-    "id": "i-010",
-    "category": "Vie en France",
-    "question": "Comment vous êtes-vous intégré(e) dans votre quartier ou votre ville ?",
-    "tips": [
-      "Parlez de votre vie réelle : voisins, associations, école des enfants, sport, bénévolat.",
-      "Il n'y a pas de bonne réponse unique : soyez concret."
-    ],
-    "sampleAnswerOutline": [
-      "Votre ville",
-      "Vos activités",
-      "Vos relations avec les autres"
-    ],
-    "origin": "custom",
-    "needs_review": true,
-    "sources": []
-  },
-  {
-    "id": "i-011",
-    "category": "Vie en France",
-    "question": "Que faites-vous pendant votre temps libre ?",
-    "tips": [
-      "C'est l'occasion de montrer votre vie en France : lectures, sorties, visites, activités.",
-      "Si vous avez visité des lieux en France, parlez-en."
-    ],
-    "sampleAnswerOutline": [
-      "Vos loisirs",
-      "Un lieu que vous avez visité",
-      "Ce qui vous plaît"
-    ],
-    "origin": "custom",
-    "needs_review": true,
-    "sources": []
-  },
-  {
-    "id": "i-012",
-    "category": "Vie en France",
-    "question": "Parlez-nous d'un aspect de la culture française qui vous plaît.",
-    "tips": [
-      "Choisissez un sujet que vous connaissez vraiment (un livre, un film, une région, une fête).",
-      "Mieux vaut un exemple précis qu'une liste."
-    ],
-    "sampleAnswerOutline": [
-      "Votre choix",
-      "Pourquoi il vous plaît",
-      "Ce que vous en avez appris"
-    ],
-    "origin": "custom",
-    "needs_review": true,
-    "sources": []
-  },
-  {
-    "id": "i-013",
-    "category": "Histoire et institutions",
-    "question": "Qui est le Président de la République ? Le Premier ministre ? Le maire de votre commune ?",
-    "tips": [
-      "Vérifiez les noms juste avant l'entretien, sur des sites officiels : ils peuvent changer.",
-      "Connaissez aussi le nom de votre commune et de votre département."
-    ],
-    "sampleAnswerOutline": [
-      "Les noms actuels",
-      "Le rôle de chacun en une phrase"
-    ],
-    "origin": "custom",
-    "needs_review": true,
-    "sources": []
-  },
-  {
-    "id": "i-014",
-    "category": "Histoire et institutions",
-    "question": "Pouvez-vous citer un événement important de l'histoire de France ?",
-    "tips": [
-      "Choisissez un événement que vous pouvez expliquer en quelques phrases.",
-      "Révisez la partie histoire du Livret du citoyen 2026."
-    ],
-    "sampleAnswerOutline": [
-      "L'événement et sa date",
-      "Ce qui s'est passé",
-      "Pourquoi il est important aujourd'hui"
-    ],
-    "origin": "custom",
-    "needs_review": true,
-    "sources": []
-  }
+ {
+  "id": "i-001",
+  "category": "Parcours personnel",
+  "kind": "personal",
+  "question": "Pouvez-vous vous présenter ?",
+  "tips": [
+   "Restez simple : nom, âge, situation familiale, métier.",
+   "Parlez calmement, avec vos propres mots.",
+   "Vos réponses doivent correspondre à votre dossier."
+  ],
+  "sampleAnswerOutline": [
+   "Qui vous êtes",
+   "Depuis quand vous vivez en France",
+   "Votre situation actuelle (travail, famille)"
+  ],
+  "modelAnswer": "Je m'appelle [prénom nom], j'ai [âge] ans. Je suis né(e) à [ville], en [pays]. J'habite à [ville] depuis [année]. Je suis [marié(e) / pacsé(e) / célibataire] et j'ai [nombre] enfant(s). Je travaille comme [métier] chez [employeur].",
+  "linkedQuestionIds": [],
+  "origin": "custom",
+  "needs_review": true,
+  "sources": []
+ },
+ {
+  "id": "i-002",
+  "category": "Parcours personnel",
+  "kind": "personal",
+  "question": "Depuis quand vivez-vous en France et pourquoi êtes-vous venu(e) ?",
+  "tips": [
+   "Donnez les dates principales sans hésiter : relisez votre dossier avant l'entretien.",
+   "Soyez honnête : l'agent a votre dossier sous les yeux."
+  ],
+  "sampleAnswerOutline": [
+   "Date d'arrivée",
+   "Raison de l'arrivée",
+   "Étapes importantes depuis"
+  ],
+  "modelAnswer": "Je suis arrivé(e) en France en [année] pour [mes études / rejoindre ma famille / le travail]. D'abord, j'ai [étape : études, premier emploi…]. Ensuite, [étape suivante]. Aujourd'hui, ma vie est ici : [travail, famille, amis].",
+  "linkedQuestionIds": [],
+  "origin": "custom",
+  "needs_review": true,
+  "sources": []
+ },
+ {
+  "id": "i-003",
+  "category": "Parcours personnel",
+  "kind": "personal",
+  "question": "Quel est votre métier ? Comment se passe votre travail ?",
+  "tips": [
+   "Décrivez concrètement ce que vous faites.",
+   "Vous pouvez parler de vos projets professionnels."
+  ],
+  "sampleAnswerOutline": [
+   "Votre poste et votre employeur",
+   "Ce que vous faites au quotidien",
+   "Vos projets"
+  ],
+  "modelAnswer": "Je suis [métier] chez [employeur] depuis [année]. Chaque jour, je [tâches principales]. Je travaille avec [collègues, clients]. Ce qui me plaît, c'est [raison]. Plus tard, je voudrais [projet].",
+  "linkedQuestionIds": [],
+  "origin": "custom",
+  "needs_review": true,
+  "sources": []
+ },
+ {
+  "id": "i-004",
+  "category": "Motivation",
+  "kind": "personal",
+  "question": "Pourquoi souhaitez-vous devenir français(e) ?",
+  "tips": [
+   "C'est souvent la question la plus importante : préparez-la, mais ne la récitez pas.",
+   "Parlez de votre attachement à la France et à ses valeurs, avec des exemples de votre vie."
+  ],
+  "sampleAnswerOutline": [
+   "Votre lien avec la France",
+   "Ce que la nationalité représente pour vous",
+   "Un exemple concret"
+  ],
+  "modelAnswer": "Je vis en France depuis [nombre] ans et ma vie est ici : [mon travail, ma famille, mes amis]. Je partage les valeurs de la République, la liberté, l'égalité et la fraternité. Par exemple, [exemple personnel : l'école de mes enfants, l'égalité au travail…]. Devenir français(e), c'est pour moi participer pleinement à la vie du pays, avec ses droits, comme voter, et ses devoirs.",
+  "linkedQuestionIds": [],
+  "origin": "custom",
+  "needs_review": true,
+  "sources": []
+ },
+ {
+  "id": "i-005",
+  "category": "Motivation",
+  "kind": "opinion",
+  "question": "Que représente pour vous la nationalité française ?",
+  "tips": [
+   "Évitez les réponses purement pratiques (passeport, démarches).",
+   "Parlez des droits et aussi des devoirs du citoyen."
+  ],
+  "sampleAnswerOutline": [
+   "Des droits (par exemple voter)",
+   "Des devoirs",
+   "Un sentiment d'appartenance"
+  ],
+  "modelAnswer": "Pour moi, la nationalité française, c'est appartenir à une communauté de citoyens qui partagent les mêmes valeurs. Cela donne des droits, comme voter et être élu, mais aussi des devoirs : respecter les lois, payer ses impôts, participer à la défense du pays et aux jurys d'assises si on est appelé. C'est aussi un engagement envers la France.",
+  "linkedQuestionIds": [],
+  "origin": "custom",
+  "needs_review": true,
+  "sources": [
+   {
+    "doc": "charte",
+    "page": 2,
+    "quote": "le devoir de concourir à la défense nationale ou de participer aux jurys d'assises."
+   }
+  ]
+ },
+ {
+  "id": "i-006",
+  "category": "Valeurs de la République",
+  "kind": "fact",
+  "question": "Quelle est la devise de la République ? Que signifie-t-elle pour vous ?",
+  "tips": [
+   "Révisez ce thème dans le Livret du citoyen 2026.",
+   "Illustrez chaque mot par un exemple de la vie quotidienne."
+  ],
+  "sampleAnswerOutline": [
+   "Citer la devise",
+   "Expliquer chaque mot simplement",
+   "Un exemple pour chacun"
+  ],
+  "modelAnswer": "La devise de la République est « Liberté, Égalité, Fraternité ». La liberté, c'est pouvoir faire tout ce qui ne nuit pas aux autres, par exemple choisir sa religion ou s'exprimer. L'égalité, c'est avoir les mêmes droits, quels que soient son sexe, son origine ou sa religion. La fraternité, c'est la solidarité, par exemple la Sécurité sociale. On voit la devise sur les mairies et les écoles.",
+  "linkedQuestionIds": [],
+  "origin": "custom",
+  "needs_review": true,
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 6,
+    "quote": "La devise « Liberté, Égalité, Fraternité »"
+   }
+  ]
+ },
+ {
+  "id": "i-007",
+  "category": "Valeurs de la République",
+  "kind": "opinion",
+  "question": "Que signifie pour vous la laïcité ?",
+  "tips": [
+   "Révisez la définition dans le Livret du citoyen 2026.",
+   "Donnez un exemple concret (école, services publics)."
+  ],
+  "sampleAnswerOutline": [
+   "Une définition simple",
+   "Ce que cela garantit",
+   "Un exemple"
+  ],
+  "modelAnswer": "La laïcité, c'est la séparation de l'État et des religions, depuis la loi de 1905. L'État est neutre : il ne favorise aucune religion. Chacun est libre de croire ou de ne pas croire, et de pratiquer sa religion dans le respect de la loi. Par exemple, à l'école publique, les élèves ne portent pas de signes religieux ostensibles, et les agents publics ne montrent pas leur religion au travail.",
+  "linkedQuestionIds": [],
+  "origin": "custom",
+  "needs_review": true,
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 13,
+    "quote": "comme le prévoit la loi du 15 mars 2004, il est interdit de porter un signe ou un vêtement qui montre sa religion de manière ostensible"
+   }
+  ]
+ },
+ {
+  "id": "i-008",
+  "category": "Valeurs de la République",
+  "kind": "opinion",
+  "question": "Que pensez-vous de l'égalité entre les femmes et les hommes ?",
+  "tips": [
+   "Répondez avec sincérité et avec des exemples (travail, famille, droits).",
+   "Révisez ce thème dans le Livret du citoyen 2026."
+  ],
+  "sampleAnswerOutline": [
+   "Votre position",
+   "Ce que dit la loi (voir le Livret)",
+   "Un exemple de votre vie"
+  ],
+  "modelAnswer": "Je pense que c'est un principe essentiel. En France, l'égalité entre les femmes et les hommes est inscrite dans la Constitution depuis 1946. Les femmes et les hommes ont les mêmes droits : voter, travailler, choisir leur conjoint, divorcer. Dans ma vie, [exemple : nous partageons les tâches à la maison, ma fille et mon fils ont les mêmes chances].",
+  "linkedQuestionIds": [],
+  "origin": "custom",
+  "needs_review": true,
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 6,
+    "quote": "L'égalité entre les femmes et les hommes est inscrite dans le préambule de la Constitution depuis 1946"
+   }
+  ]
+ },
+ {
+  "id": "i-009",
+  "category": "Droits et devoirs",
+  "kind": "fact",
+  "question": "Pouvez-vous citer des droits et des devoirs du citoyen français ?",
+  "tips": [
+   "Préparez deux ou trois exemples de chaque.",
+   "La Charte des droits et devoirs du citoyen français est une bonne base."
+  ],
+  "sampleAnswerOutline": [
+   "Deux ou trois droits",
+   "Deux ou trois devoirs",
+   "Pourquoi ils vont ensemble"
+  ],
+  "modelAnswer": "Le citoyen a des droits : voter et être élu, s'exprimer librement, pratiquer sa religion, être protégé par la loi. Il a aussi des devoirs : respecter les lois, payer ses impôts, participer à la défense nationale et aux jurys d'assises. Les droits et les devoirs vont ensemble : on reçoit de la société et on lui donne aussi.",
+  "linkedQuestionIds": [],
+  "origin": "custom",
+  "needs_review": true,
+  "sources": [
+   {
+    "doc": "charte",
+    "page": 2,
+    "quote": "Chacun a le devoir de contribuer, selon ses capacités financières, aux dépenses de la Nation par le paiement d'impôts et de cotisations sociales."
+   }
+  ]
+ },
+ {
+  "id": "i-010",
+  "category": "Vie en France",
+  "kind": "personal",
+  "question": "Comment vous êtes-vous intégré(e) dans votre quartier ou votre ville ?",
+  "tips": [
+   "Parlez de votre vie réelle : voisins, associations, école des enfants, sport, bénévolat.",
+   "Il n'y a pas de bonne réponse unique : soyez concret."
+  ],
+  "sampleAnswerOutline": [
+   "Votre ville",
+   "Vos activités",
+   "Vos relations avec les autres"
+  ],
+  "modelAnswer": "J'habite à [ville] depuis [année]. Je connais bien mes voisins, [exemple]. Je fais du [sport / bénévolat] au [club / association]. [Mes enfants vont à l'école du quartier et je participe aux réunions de parents.] J'aime ma ville pour [raison].",
+  "linkedQuestionIds": [],
+  "origin": "custom",
+  "needs_review": true,
+  "sources": []
+ },
+ {
+  "id": "i-011",
+  "category": "Vie en France",
+  "kind": "personal",
+  "question": "Que faites-vous pendant votre temps libre ?",
+  "tips": [
+   "C'est l'occasion de montrer votre vie en France : lectures, sorties, visites, activités.",
+   "Si vous avez visité des lieux en France, parlez-en."
+  ],
+  "sampleAnswerOutline": [
+   "Vos loisirs",
+   "Un lieu que vous avez visité",
+   "Ce qui vous plaît"
+  ],
+  "modelAnswer": "Pendant mon temps libre, j'aime [activité]. Le week-end, je [sortie, sport, famille]. L'année dernière, j'ai visité [lieu en France, par exemple le Mont-Saint-Michel] et j'ai aimé [détail].",
+  "linkedQuestionIds": [],
+  "origin": "custom",
+  "needs_review": true,
+  "sources": []
+ },
+ {
+  "id": "i-012",
+  "category": "Vie en France",
+  "kind": "personal",
+  "question": "Parlez-nous d'un aspect de la culture française qui vous plaît.",
+  "tips": [
+   "Choisissez un sujet que vous connaissez vraiment (un livre, un film, une région, une fête).",
+   "Mieux vaut un exemple précis qu'une liste."
+  ],
+  "sampleAnswerOutline": [
+   "Votre choix",
+   "Pourquoi il vous plaît",
+   "Ce que vous en avez appris"
+  ],
+  "modelAnswer": "J'aime beaucoup [exemple : la gastronomie, un écrivain comme Victor Hugo, un musée comme le Louvre]. [Ce que c'est en une phrase.] Cela me plaît parce que [raison]. J'ai découvert [détail appris].",
+  "linkedQuestionIds": [],
+  "origin": "custom",
+  "needs_review": true,
+  "sources": []
+ },
+ {
+  "id": "i-013",
+  "category": "Histoire et institutions",
+  "kind": "fact",
+  "question": "Qui est le Président de la République ? Le Premier ministre ? Le maire de votre commune ?",
+  "tips": [
+   "Vérifiez les noms juste avant l'entretien, sur des sites officiels : ils peuvent changer.",
+   "Connaissez aussi le nom de votre commune et de votre département."
+  ],
+  "sampleAnswerOutline": [
+   "Les noms actuels",
+   "Le rôle de chacun en une phrase"
+  ],
+  "modelAnswer": "Le Président de la République est [nom, à vérifier sur elysee.fr]. Il est élu pour 5 ans au suffrage universel direct. Le Premier ministre est [nom, à vérifier sur gouvernement.fr] : il dirige le Gouvernement. Le maire de [ma commune] est [nom] : il est élu par le conseil municipal.",
+  "linkedQuestionIds": [],
+  "origin": "custom",
+  "needs_review": true,
+  "sources": []
+ },
+ {
+  "id": "i-014",
+  "category": "Histoire et institutions",
+  "kind": "fact",
+  "question": "Pouvez-vous citer un événement important de l'histoire de France ?",
+  "tips": [
+   "Choisissez un événement que vous pouvez expliquer en quelques phrases.",
+   "Révisez la partie histoire du Livret du citoyen 2026."
+  ],
+  "sampleAnswerOutline": [
+   "L'événement et sa date",
+   "Ce qui s'est passé",
+   "Pourquoi il est important aujourd'hui"
+  ],
+  "modelAnswer": "La prise de la Bastille, le 14 juillet 1789. Les Parisiens ont pris cette prison, symbole du pouvoir du roi. C'est le début de la Révolution française, qui a mis fin aux privilèges et a donné la Déclaration des droits de l'homme et du citoyen. C'est pour cela que le 14 juillet est la fête nationale.",
+  "linkedQuestionIds": [
+   "q-143",
+   "q-136"
+  ],
+  "origin": "custom",
+  "needs_review": true,
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 40,
+    "quote": "Le 14 juillet 1789, les Parisiens s'emparent de la Bastille."
+   }
+  ]
+ },
+ {
+  "id": "i-015",
+  "category": "Valeurs de la République",
+  "kind": "fact",
+  "question": "Quels sont les symboles de la République ?",
+  "tips": [
+   "Citez-en au moins trois.",
+   "Pour chacun, dites où on le voit."
+  ],
+  "sampleAnswerOutline": [
+   "Le drapeau",
+   "L'hymne et la devise",
+   "Marianne et le 14 juillet"
+  ],
+  "modelAnswer": "Les symboles de la République sont le drapeau bleu, blanc, rouge, l'hymne national La Marseillaise, la devise « Liberté, Égalité, Fraternité », Marianne, qui représente la République, et la fête nationale du 14 juillet. On voit le drapeau et la devise sur les bâtiments publics, et le buste de Marianne dans les mairies.",
+  "linkedQuestionIds": [
+   "q-145",
+   "q-136"
+  ],
+  "origin": "custom",
+  "needs_review": true,
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 79,
+    "quote": "« Marianne » est la représentation symbolique de la République."
+   }
+  ]
+ },
+ {
+  "id": "i-016",
+  "category": "Valeurs de la République",
+  "kind": "fact",
+  "question": "Pouvez-vous chanter ou réciter le début de La Marseillaise ?",
+  "tips": [
+   "Entraînez-vous sur la page « La Marseillaise » de ce site.",
+   "Connaître le 1er couplet et le refrain suffit en général."
+  ],
+  "sampleAnswerOutline": [
+   "Le 1er couplet",
+   "Le refrain",
+   "L'auteur et la date"
+  ],
+  "modelAnswer": "Allons enfants de la Patrie, le jour de gloire est arrivé ! Contre nous de la tyrannie, l'étendard sanglant est levé… Aux armes, citoyens, formez vos bataillons, marchons, marchons ! Qu'un sang impur abreuve nos sillons ! Elle a été composée par Rouget de Lisle en 1792.",
+  "linkedQuestionIds": [
+   "q-001",
+   "q-179"
+  ],
+  "origin": "custom",
+  "needs_review": true,
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 9,
+    "quote": "composée par Rouget de Lisle en 1792"
+   }
+  ]
+ },
+ {
+  "id": "i-017",
+  "category": "Droits et devoirs",
+  "kind": "opinion",
+  "question": "Que feriez-vous si vous étiez victime ou témoin d'une discrimination ?",
+  "tips": [
+   "Montrez que vous connaissez les recours.",
+   "Restez calme et factuel."
+  ],
+  "sampleAnswerOutline": [
+   "Ce qu'est une discrimination",
+   "À qui s'adresser",
+   "Votre attitude"
+  ],
+  "modelAnswer": "Une discrimination, c'est traiter quelqu'un moins bien à cause de son origine, de son sexe, de sa religion ou de son handicap. C'est interdit par la loi. Je garderais des preuves, puis je pourrais porter plainte à la police ou à la gendarmerie, ou saisir le Défenseur des droits. Si j'étais témoin, je pourrais aider la victime et témoigner.",
+  "linkedQuestionIds": [],
+  "origin": "custom",
+  "needs_review": true,
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 30,
+    "quote": "Le Défenseur des droits : autorité administrative indépendante, créée en 2011, qui intervient en cas de litige avec une administration, de discrimination ou d'atteinte aux droits."
+   }
+  ]
+ },
+ {
+  "id": "i-018",
+  "category": "Droits et devoirs",
+  "kind": "opinion",
+  "question": "Pourquoi est-il important de voter ?",
+  "tips": [
+   "Parlez du suffrage universel et de la démocratie.",
+   "Citez les élections que vous connaissez."
+  ],
+  "sampleAnswerOutline": [
+   "Le vote, un droit et un devoir civique",
+   "Les élections",
+   "Ce que cela change"
+  ],
+  "modelAnswer": "Voter permet de choisir nos représentants : le Président, les députés, le maire, les députés européens. C'est la base de la démocratie : le pouvoir vient du peuple. Le vote est libre et secret. Ce n'est pas obligatoire, mais c'est un devoir civique. Les femmes votent en France depuis 1944.",
+  "linkedQuestionIds": [
+   "q-162"
+  ],
+  "origin": "custom",
+  "needs_review": true,
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 17,
+    "quote": "Les femmes françaises n'ont obtenu le droit de vote qu'en avril 1944"
+   }
+  ]
+ },
+ {
+  "id": "i-019",
+  "category": "Valeurs de la République",
+  "kind": "opinion",
+  "question": "Une personne peut-elle critiquer une religion en France ?",
+  "tips": [
+   "Distinguez la critique d'une religion et l'attaque contre des personnes.",
+   "Révisez le Livret, p. 11-12."
+  ],
+  "sampleAnswerOutline": [
+   "La liberté d'expression",
+   "Le blasphème",
+   "Les limites"
+  ],
+  "modelAnswer": "Oui. En France, le blasphème n'est pas un délit : on a le droit de critiquer ou de se moquer d'une religion. C'est la liberté d'expression. Mais il y a des limites : on ne peut pas insulter ou diffamer des personnes, ni appeler à la haine ou à la violence contre elles à cause de leur religion.",
+  "linkedQuestionIds": [],
+  "origin": "custom",
+  "needs_review": true,
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 11,
+    "quote": "En France, ce n'est pas un délit. Chacun a le droit de critiquer ou de se moquer d'une religion"
+   }
+  ]
+ },
+ {
+  "id": "i-020",
+  "category": "Vie en France",
+  "kind": "opinion",
+  "question": "Comment les parents doivent-ils élever leurs enfants selon la loi française ?",
+  "tips": [
+   "Parlez de l'autorité parentale, de l'école et de l'interdiction des violences.",
+   "Révisez le Livret, p. 74-75."
+  ],
+  "sampleAnswerOutline": [
+   "L'autorité parentale",
+   "L'école obligatoire",
+   "Pas de violence"
+  ],
+  "modelAnswer": "Les deux parents exercent l'autorité parentale : ils doivent protéger l'enfant, veiller à sa santé, à sa sécurité et à son éducation. L'instruction est obligatoire de 3 à 16 ans. Les violences, y compris les châtiments corporels, sont interdites. Les parents associent l'enfant aux décisions qui le concernent, selon son âge.",
+  "linkedQuestionIds": [
+   "q-250",
+   "q-259",
+   "q-248"
+  ],
+  "origin": "custom",
+  "needs_review": true,
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 74,
+    "quote": "L'autorité parentale s'exerce sans violences physiques ou psychologiques."
+   }
+  ]
+ },
+ {
+  "id": "i-021",
+  "category": "Histoire et institutions",
+  "kind": "fact",
+  "question": "Que s'est-il passé pendant la Seconde Guerre mondiale en France ?",
+  "tips": [
+   "Citez deux ou trois dates.",
+   "Parlez de la Résistance et de la Libération."
+  ],
+  "sampleAnswerOutline": [
+   "L'occupation",
+   "La Résistance",
+   "La Libération"
+  ],
+  "modelAnswer": "De 1939 à 1945, la France est en guerre contre l'Allemagne nazie. En 1940, elle est occupée. Le 18 juin 1940, le général de Gaulle appelle à la Résistance depuis Londres. Jean Moulin unifie la Résistance. Les nazis exterminent des millions de Juifs : c'est la Shoah. Le débarquement en Normandie a lieu le 6 juin 1944, Paris est libérée le 25 août 1944, et l'Allemagne capitule le 8 mai 1945.",
+  "linkedQuestionIds": [
+   "q-146",
+   "q-140",
+   "q-155",
+   "q-157",
+   "q-147"
+  ],
+  "origin": "custom",
+  "needs_review": true,
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 44,
+    "quote": "Son appel via la radio britannique (BBC), le 18 juin 1940, marque le début de la Résistance."
+   }
+  ]
+ },
+ {
+  "id": "i-022",
+  "category": "Histoire et institutions",
+  "kind": "fact",
+  "question": "Comment fonctionnent les institutions de la Ve République ?",
+  "tips": [
+   "Présentez les trois pouvoirs.",
+   "Une phrase par institution suffit."
+  ],
+  "sampleAnswerOutline": [
+   "Le pouvoir exécutif",
+   "Le pouvoir législatif",
+   "Le pouvoir judiciaire"
+  ],
+  "modelAnswer": "La Ve République est née avec la Constitution de 1958. Le pouvoir exécutif est exercé par le Président de la République, élu pour 5 ans, et par le Gouvernement dirigé par le Premier ministre. Le pouvoir législatif appartient au Parlement : l'Assemblée nationale et le Sénat votent les lois. Le pouvoir judiciaire est exercé par les juges, qui sont indépendants.",
+  "linkedQuestionIds": [
+   "q-137",
+   "q-134"
+  ],
+  "origin": "custom",
+  "needs_review": true,
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 45,
+    "quote": "Adoptée par référendum du 28 septembre 1958, la Constitution de la Vème République est promulguée le 4 octobre 1958."
+   }
+  ]
+ },
+ {
+  "id": "i-023",
+  "category": "Histoire et institutions",
+  "kind": "fact",
+  "question": "Que savez-vous de l'Union européenne ?",
+  "tips": [
+   "Citez la date de création et un symbole.",
+   "Dites ce que l'UE apporte aux citoyens."
+  ],
+  "sampleAnswerOutline": [
+   "Sa création",
+   "Ses symboles",
+   "Ce qu'elle apporte"
+  ],
+  "modelAnswer": "La construction européenne commence après la guerre, avec la CECA en 1951 et le traité de Rome en 1957 ; la France est un pays fondateur. L'Union européenne est créée en 1992 par le traité de Maastricht. Sa monnaie est l'euro, en circulation depuis 2002. Les citoyens européens peuvent circuler, vivre et travailler dans les autres pays de l'Union. Le Parlement européen siège à Strasbourg.",
+  "linkedQuestionIds": [
+   "q-151",
+   "q-156",
+   "q-164",
+   "q-138"
+  ],
+  "origin": "custom",
+  "needs_review": true,
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 22,
+    "quote": "En 1992, avec la signature du traité de Maastricht, l'Union européenne est créée"
+   }
+  ]
+ },
+ {
+  "id": "i-024",
+  "category": "Vie en France",
+  "kind": "opinion",
+  "question": "Que faites-vous pour l'environnement au quotidien ?",
+  "tips": [
+   "Donnez des gestes concrets.",
+   "Le Livret cite le tri, l'énergie et les transports."
+  ],
+  "sampleAnswerOutline": [
+   "Les déchets",
+   "L'énergie",
+   "Les déplacements"
+  ],
+  "modelAnswer": "Je trie mes déchets selon les règles de ma commune et je porte les encombrants à la déchèterie. Je fais attention à l'énergie : chauffage à 19 °C, appareils éteints. Pour les trajets courts, je marche ou je prends le vélo ou les transports en commun. Depuis 2004, la Charte de l'environnement fait de la protection de l'environnement un devoir pour chacun.",
+  "linkedQuestionIds": [
+   "q-220"
+  ],
+  "origin": "custom",
+  "needs_review": true,
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 66,
+    "quote": "Il est important de prendre connaissance des mesures de tri prévues dans la commune où l'on habite et de les appliquer."
+   }
+  ]
+ },
+ {
+  "id": "i-025",
+  "category": "Droits et devoirs",
+  "kind": "opinion",
+  "question": "Que pensez-vous du fait de payer des impôts ?",
+  "tips": [
+   "Montrez que vous comprenez à quoi servent les impôts.",
+   "Parlez de la solidarité."
+  ],
+  "sampleAnswerOutline": [
+   "Une obligation",
+   "À quoi ils servent",
+   "La solidarité"
+  ],
+  "modelAnswer": "Payer ses impôts est une obligation : chaque année, il faut déclarer ses revenus. C'est aussi juste, car chacun contribue selon ses moyens. Les impôts financent les services publics pour tous : l'école, les hôpitaux, la police, les routes. C'est une forme de fraternité et de solidarité.",
+  "linkedQuestionIds": [
+   "q-003",
+   "q-004"
+  ],
+  "origin": "custom",
+  "needs_review": true,
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 34,
+    "quote": "de déclarer l'intégralité de ses revenus et de payer ses impôts."
+   }
+  ]
+ }
 ]

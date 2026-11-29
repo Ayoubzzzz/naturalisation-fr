@@ -19,6 +19,7 @@ import {
   type Song,
 } from "@/lib/marseillaise";
 import { randomSeed } from "@/lib/rng";
+import { frenchVoice } from "@/lib/speech";
 import { fmt } from "@/lib/text";
 
 const M = t.marseillaise;
@@ -114,11 +115,6 @@ export function Marseillaise({ song, audio }: { song: Song; audio?: Audio }) {
 }
 
 /* ---------- 1. Listen: speech synthesis, karaoke highlight, optional pause to repeat ---------- */
-
-function frenchVoice(): SpeechSynthesisVoice | null {
-  const voices = window.speechSynthesis.getVoices();
-  return voices.find((v) => v.lang === "fr-FR") ?? voices.find((v) => v.lang.startsWith("fr")) ?? null;
-}
 
 function Listen({ section, song, audio, onDone }: { section: Section; song: Song; audio?: Audio; onDone: () => void }) {
   const [withRefrain, setWithRefrain] = useState(section.id !== "refrain");

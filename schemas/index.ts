@@ -137,6 +137,10 @@ export const InterviewPrompt = z.object({
   question: z.string(),
   tips: z.array(z.string()),
   sampleAnswerOutline: z.array(z.string()),
+  /** personal: the model answer is a template with [brackets]; opinion: values; fact: knowledge, linked to the QCM. */
+  kind: z.enum(["personal", "opinion", "fact"]),
+  modelAnswer: z.string().min(1),
+  linkedQuestionIds: z.array(z.string().regex(/^(q|c)-\d{3,}$/)),
   origin: Origin,
   needs_review: z.boolean(),
   sources: z.array(SourceRef),

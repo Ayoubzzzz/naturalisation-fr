@@ -41,4 +41,13 @@ if (existsSync("content/livret/index.json")) {
   for (const c of chapters)
     if (!existsSync(`content/livret/${c.id}.md`)) { failed++; console.error(`✗ content/livret/${c.id}.md is missing`); }
 }
+if (existsSync("content/interview/prompts.json") && existsSync("content/questions/raw.json")) {
+  const known = new Set<string>();
+  for (const q of JSON.parse(await readFile("content/questions/raw.json", "utf8")).questions) known.add(q.id);
+  if (existsSync("content/questions/questions.json"))
+    for (const q of JSON.parse(await readFile("content/questions/questions.json", "utf8"))) known.add(q.id);
+  for (const p of JSON.parse(await readFile("content/interview/prompts.json", "utf8")))
+    for (const id of p.linkedQuestionIds ?? [])
+      if (!known.has(id)) { failed++; console.error(`✗ interview ${p.id} links unknown question ${id}`); }
+}
 process.exit(failed ? 1 : 0);

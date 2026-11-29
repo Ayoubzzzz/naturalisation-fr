@@ -113,3 +113,14 @@ test("marseillaise: steps work and recall scores the refrain", async ({ page }) 
   await expect(page.getByRole("status")).toContainText("par cœur");
   await expect(page.getByRole("tab", { name: /De mémoire/ })).toContainText("✓");
 });
+
+test("interview: oral drill shows the model answer and moves on after a self-rating", async ({ page }) => {
+  await page.goto("/entretien/");
+  await page.getByRole("button", { name: "Commencer" }).click();
+  await expect(page.getByText("Question d'entretien factice ?").first()).toBeVisible();
+  await page.getByRole("button", { name: "Voir la réponse modèle" }).click();
+  await expect(page.getByText("Réponse modèle factice avec [crochets].").first()).toBeVisible();
+  await expect(page.getByRole("link", { name: "S'entraîner en QCM sur ce sujet" }).first()).toHaveAttribute("href", "/entrainement/?ids=q-001");
+  await page.getByRole("button", { name: "Bien répondu" }).click();
+  await expect(page.getByText("Vous avez fait le tour")).toBeVisible();
+});

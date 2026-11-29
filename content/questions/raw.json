@@ -1,0 +1,3395 @@
+{
+  "source": {
+    "doc": "questions-2025-12",
+    "sha256": "482f5d9f91f0fd33e0726800022c66bd6bac6f8edadd0a2492820a7b5eb2bed6"
+  },
+  "extractedAt": "2026-11-29T08:43:02.603Z",
+  "count": 259,
+  "questions": [
+    {
+      "id": "q-001",
+      "theme": "principes-valeurs",
+      "type": "knowledge",
+      "question": "Complétez les paroles de la Marseillaise \"Allons enfants de la patrie...\"",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 1
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-002",
+      "theme": "principes-valeurs",
+      "type": "knowledge",
+      "question": "Dans le cadre d'un entretien d'embauche, que peut-on demander au candidat ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 1
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-003",
+      "theme": "principes-valeurs",
+      "type": "knowledge",
+      "question": "Déclarer ses revenus aux services fiscaux est :",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 1
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-004",
+      "theme": "principes-valeurs",
+      "type": "knowledge",
+      "question": "En France, les impôts permettent de financer les dépenses publiques. Quelle proposition est correcte ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 1
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-005",
+      "theme": "principes-valeurs",
+      "type": "knowledge",
+      "question": "La liberté d'association est :",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 1
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-006",
+      "theme": "principes-valeurs",
+      "type": "knowledge",
+      "question": "La liberté d'expression sur les réseaux sociaux en France est :",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 1
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-007",
+      "theme": "principes-valeurs",
+      "type": "knowledge",
+      "question": "Lequel de ces prénoms évoque un symbole de la République ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 1
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-008",
+      "theme": "principes-valeurs",
+      "type": "knowledge",
+      "question": "Lequel de ces symboles représente la République française ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 1
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-009",
+      "theme": "principes-valeurs",
+      "type": "knowledge",
+      "question": "Où peut-on voir la devise de la République ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 1
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-010",
+      "theme": "principes-valeurs",
+      "type": "knowledge",
+      "question": "Lesquels sont des symboles officiels de la République française ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 1
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-011",
+      "theme": "principes-valeurs",
+      "type": "knowledge",
+      "question": "Peut-on brûler publiquement un drapeau français ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 1
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-012",
+      "theme": "principes-valeurs",
+      "type": "knowledge",
+      "question": "Quand la sécurité sociale a-t-elle été établie en France ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 1
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-013",
+      "theme": "principes-valeurs",
+      "type": "knowledge",
+      "question": "Que commémore la fête nationale ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 1
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-014",
+      "theme": "principes-valeurs",
+      "type": "knowledge",
+      "question": "Que porte Marianne sur la tête ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 1
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-015",
+      "theme": "principes-valeurs",
+      "type": "knowledge",
+      "question": "Que signifie le mot “fraternité” dans la devise française ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 1
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-016",
+      "theme": "principes-valeurs",
+      "type": "knowledge",
+      "question": "Quel symbole de la République peut-on voir sur les maillots de l'équipe de France de football ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 1
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-017",
+      "theme": "principes-valeurs",
+      "type": "knowledge",
+      "question": "Quelle est la devise de la République française ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 1
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-018",
+      "theme": "principes-valeurs",
+      "type": "knowledge",
+      "question": "Qu'est-ce que la liberté d'association ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 1
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-019",
+      "theme": "principes-valeurs",
+      "type": "knowledge",
+      "question": "Qu'est-ce qu'une liberté ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 1
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-020",
+      "theme": "principes-valeurs",
+      "type": "knowledge",
+      "question": "Selon la Constitution, la France est une République…",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 1
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-021",
+      "theme": "principes-valeurs",
+      "type": "knowledge",
+      "question": "Sur quel document peut-on voir Marianne ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 1
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-022",
+      "theme": "principes-valeurs",
+      "type": "knowledge",
+      "question": "Une des valeurs de la devise républicaine est l'Égalité. Qu'est-ce que cela signifie ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 1
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-023",
+      "theme": "principes-valeurs",
+      "type": "knowledge",
+      "question": "Une personne peut-elle changer librement de religion en France ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 1
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-024",
+      "theme": "principes-valeurs",
+      "type": "knowledge",
+      "question": "Selon le principe de laïcité, que signifie la neutralité de l’État ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 1
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-025",
+      "theme": "principes-valeurs",
+      "type": "knowledge",
+      "question": "Que peut faire un usager du service public dans une mairie ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 1
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-026",
+      "theme": "principes-valeurs",
+      "type": "knowledge",
+      "question": "En France, il est possible pour l'État de financer :",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 1
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-027",
+      "theme": "principes-valeurs",
+      "type": "knowledge",
+      "question": "En quelle année la loi de séparation des Églises et de l'État a-t-elle été votée ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 1
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-028",
+      "theme": "principes-valeurs",
+      "type": "knowledge",
+      "question": "Que dit la loi de 1905 ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 1
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-029",
+      "theme": "principes-valeurs",
+      "type": "knowledge",
+      "question": "Que garantit le principe de laïcité ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 1
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-030",
+      "theme": "principes-valeurs",
+      "type": "knowledge",
+      "question": "Quel jour célèbre-t-on officiellement la laïcité en France ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 1
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-031",
+      "theme": "principes-valeurs",
+      "type": "knowledge",
+      "question": "Quel symbole religieux peut être porté dans une école publique dans le respect de la laïcité ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 2
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-032",
+      "theme": "principes-valeurs",
+      "type": "knowledge",
+      "question": "Quel terme désigne précisément la haine ou les préjugés contre les Juifs ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 2
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-033",
+      "theme": "principes-valeurs",
+      "type": "knowledge",
+      "question": "Quel texte est considéré comme le texte fondateur de la laïcité ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 2
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-034",
+      "theme": "principes-valeurs",
+      "type": "knowledge",
+      "question": "Quelle institution française doit rester neutre en matière de religion ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 2
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-035",
+      "theme": "principes-valeurs",
+      "type": "knowledge",
+      "question": "Qu'est-ce que la laïcité ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 2
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-036",
+      "theme": "principes-valeurs",
+      "type": "knowledge",
+      "question": "À l'école, la charte de la laïcité permet de :",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 2
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-037",
+      "theme": "principes-valeurs",
+      "type": "knowledge",
+      "question": "Qui doit respecter et veiller à la neutralité religieuse dans les services publics ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 2
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-038",
+      "theme": "principes-valeurs",
+      "type": "knowledge",
+      "question": "Une personne déclare ne croire en aucun dieu. On peut dire :",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 2
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-039",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "Comment est désigné le Premier ministre ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 3
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-040",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "Qui peut se présenter aux élections présidentielles ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 3
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-041",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "À qui appartient la souveraineté nationale ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 3
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-042",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "Qui est élu lors des élections municipales ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 3
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-043",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "L'inscription sur les listes électorales est :",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 3
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-044",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "Quelle condition est nécessaire pour voter aux élections présidentielles ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 3
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-045",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "Quelle condition faut-il remplir pour être candidat aux élections municipales ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 3
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-046",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "Parmi ces autorités, laquelle est élue ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 3
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-047",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "Quelles sont les fonctions du maire ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 3
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-048",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "Qui peut se présenter aux élections présidentielles ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 3
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-049",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "Une personne, n'ayant pas d'accès à internet, veut s'inscrire sur les listes électorales pour pouvoir voter aux prochaines élections politiques. Où peut-elle s'inscrire ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 3
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-050",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "À quel âge peut-on devenir électeur ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 3
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-051",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "En France, est-ce obligatoire de voter ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 3
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-052",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "A-t-on le droit de ne pas respecter une loi ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 3
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-053",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "Comment sont désignés les députés ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 3
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-054",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "Qui vote les lois ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 3
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-055",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "La séparation des pouvoirs est un principe fondamental. Quels sont les trois pouvoirs concernés ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 3
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-056",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "Qu'est-ce que l'État de droit ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 3
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-057",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "Quelles sont les durées du mandat du conseil municipal et du maire ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 3
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-058",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "Qui est élu lors des élections législatives ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 3
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-059",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "Quelle est la durée du mandat du Président de la République française ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 3
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-060",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "Quelle est la durée du mandat des députés ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 3
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-061",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "Quelle est la durée du mandat des sénateurs ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 3
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-062",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "Qui dirige l'action du gouvernement ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 3
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-063",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "En France, est-ce possible d'adhérer à un parti politique ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 3
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-064",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "Qui sanctionne l'auteur d'un vol ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 3
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-065",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "Qui gère les collèges publics ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 3
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-066",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "Qui gère les écoles primaires et maternelles publiques ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 3
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-067",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "Comment sont désignés les maires ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 3
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-068",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "Quelle collectivité territoriale est responsable des transports régionaux ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 4
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-069",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "Quelle est l'une des voies possibles pour modifier la Constitution ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 4
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-070",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "Qui assure l'intérim du président de la République en cas de décès ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 4
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-071",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "Quel est le rôle du Conseil constitutionnel ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 4
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-072",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "Quelle condition est obligatoire pour se présenter à l'élection présidentielle ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 4
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-073",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "Combien y a-t-il de départements en France ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 4
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-074",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "Comment est organisé le découpage administratif de la France ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 4
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-075",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "Qui représente l'État dans un département ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 4
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-076",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "Quel est le rôle du Président de la République ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 4
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-077",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "Quel est le rôle du Premier ministre ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 4
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-078",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "Quel est le rôle du Défenseur des droits ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 4
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-079",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "En quelle année la citoyenneté européenne a-t-elle été créée ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 4
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-080",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "Quel est le dernier État à avoir intégré l’Union Européenne en 2013 ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 4
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-081",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "Qui a composé l'hymne de l'Union européenne ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 4
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-082",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "Quand est célébrée la journée de l'Europe ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 4
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-083",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "Où est le siège de la Banque centrale européenne ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 4
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-084",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "Où est le siège de la Commission européenne ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 4
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-085",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "Qui siège au Parlement européen ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 4
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-086",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "Les citoyens de l’Union européenne peuvent-ils voter aux élections locales dans un autre État de l’Union ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 4
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-087",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "Combien d'États font partie de l'Union européenne au 1er janvier 2025 ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 4
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-088",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "En quelle année le traité de Maastricht, qui marque la fondation de l'Union européenne, a-t-il été signé ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 4
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-089",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "Quel traité concerne la construction de l'Union européenne ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 4
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-090",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "Quel État a quitté l'Union Européenne en 2020 ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 4
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-091",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "Quelle est la devise de l’Union européenne ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 4
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-092",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "Quel est l'hymne de l'Union Européenne ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 4
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-093",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "De quoi est composé le drapeau européen ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 4
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-094",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "Qui élit les députés européens ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 4
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-095",
+      "theme": "institutions",
+      "type": "knowledge",
+      "question": "Où est le siège du Parlement européen ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 4
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-096",
+      "theme": "droits-devoirs",
+      "type": "knowledge",
+      "question": "À quoi sert le droit de grève ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 5
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-097",
+      "theme": "droits-devoirs",
+      "type": "knowledge",
+      "question": "Au nom de quoi l'État justifie-t-il la restriction des droits ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 5
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-098",
+      "theme": "droits-devoirs",
+      "type": "knowledge",
+      "question": "Laquelle de ces citations est inscrite dans la Déclaration des Droits de l'Homme et du Citoyen de 1789 ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 5
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-099",
+      "theme": "droits-devoirs",
+      "type": "knowledge",
+      "question": "L'article 4 de la Déclaration des droits de l'homme et du citoyen affirme que \"la liberté consiste à pouvoir faire tout ce qui ne nuit pas à autrui\". Qu'est-ce que cela signifie ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 5
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-100",
+      "theme": "droits-devoirs",
+      "type": "knowledge",
+      "question": "Que dit l'article 1er de la Constitution française ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 5
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-101",
+      "theme": "droits-devoirs",
+      "type": "knowledge",
+      "question": "Que garantit la liberté de la presse ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 5
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-102",
+      "theme": "droits-devoirs",
+      "type": "knowledge",
+      "question": "Que permet la liberté de circulation ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 5
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-103",
+      "theme": "droits-devoirs",
+      "type": "knowledge",
+      "question": "Que signifie être citoyen d'un État ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 5
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-104",
+      "theme": "droits-devoirs",
+      "type": "knowledge",
+      "question": "Que sont les droits fondamentaux ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 5
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-105",
+      "theme": "droits-devoirs",
+      "type": "knowledge",
+      "question": "Quel droit protège une personne contre une arrestation arbitraire ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 5
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-106",
+      "theme": "droits-devoirs",
+      "type": "knowledge",
+      "question": "Quel est le texte fondateur établissant les droits et les devoirs de chaque citoyen ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 5
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-107",
+      "theme": "droits-devoirs",
+      "type": "knowledge",
+      "question": "Quel texte affirme que tous les hommes naissent libres et égaux en droits ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 5
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-108",
+      "theme": "droits-devoirs",
+      "type": "knowledge",
+      "question": "Quelle situation est une atteinte à la dignité humaine ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 5
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-109",
+      "theme": "droits-devoirs",
+      "type": "knowledge",
+      "question": "Qu'est-ce que la liberté d'expression ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 5
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-110",
+      "theme": "droits-devoirs",
+      "type": "knowledge",
+      "question": "Suite à une interpellation par la police, il est possible de :",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 5
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-111",
+      "theme": "droits-devoirs",
+      "type": "knowledge",
+      "question": "Tous les citoyens français ont-ils une religion ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 5
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-112",
+      "theme": "droits-devoirs",
+      "type": "knowledge",
+      "question": "À quel âge est la majorité numérique en France ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 5
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-113",
+      "theme": "droits-devoirs",
+      "type": "knowledge",
+      "question": "Dans lequel de ces endroits est-on autorisé à fumer ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 5
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-114",
+      "theme": "droits-devoirs",
+      "type": "knowledge",
+      "question": "En France, la conduite sans permis d'une moto est :",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 5
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-115",
+      "theme": "droits-devoirs",
+      "type": "knowledge",
+      "question": "En quoi consiste le devoir de solidarité ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 5
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-116",
+      "theme": "droits-devoirs",
+      "type": "knowledge",
+      "question": "Est-ce légal d'être marié à plusieurs personnes en même temps ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 5
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-117",
+      "theme": "droits-devoirs",
+      "type": "knowledge",
+      "question": "Est-ce obligatoire de déclarer ses impôts chaque année en France ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 5
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-118",
+      "theme": "droits-devoirs",
+      "type": "knowledge",
+      "question": "Est-il obligatoire de porter secours à une personne en danger ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 5
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-119",
+      "theme": "droits-devoirs",
+      "type": "knowledge",
+      "question": "Être juré d'assises est :",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 5
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-120",
+      "theme": "droits-devoirs",
+      "type": "knowledge",
+      "question": "La vente d'alcool en France est interdite aux personnes de moins de :",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 5
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-121",
+      "theme": "droits-devoirs",
+      "type": "knowledge",
+      "question": "Le non-respect du code de la route est :",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 5
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-122",
+      "theme": "droits-devoirs",
+      "type": "knowledge",
+      "question": "Lequel de ces crimes ou délits peut entrainer la privation des droits civils et politiques par un juge ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 5
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-123",
+      "theme": "droits-devoirs",
+      "type": "knowledge",
+      "question": "Pour obtenir une carte d'identité, il faut :",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 5
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-124",
+      "theme": "droits-devoirs",
+      "type": "knowledge",
+      "question": "Pour quel motif peut-on limiter la liberté d'expression ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 5
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-125",
+      "theme": "droits-devoirs",
+      "type": "knowledge",
+      "question": "Que doit faire un citoyen s'il est appelé à être juré dans un procès d'assises ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 6
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-126",
+      "theme": "droits-devoirs",
+      "type": "knowledge",
+      "question": "Quel est l'âge de la majorité civile en France ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 6
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-127",
+      "theme": "droits-devoirs",
+      "type": "knowledge",
+      "question": "Quel est l'un des devoirs principaux d'un citoyen français ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 6
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-128",
+      "theme": "droits-devoirs",
+      "type": "knowledge",
+      "question": "Quelle est l'infraction la plus grave ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 6
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-129",
+      "theme": "droits-devoirs",
+      "type": "knowledge",
+      "question": "Qu'est-ce que la citoyenneté numérique ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 6
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-130",
+      "theme": "droits-devoirs",
+      "type": "knowledge",
+      "question": "Qu'est-ce que le devoir de mémoire ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 6
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-131",
+      "theme": "droits-devoirs",
+      "type": "knowledge",
+      "question": "Qui peut être appelé à faire partie d’un jury d’assises en France ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 6
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-132",
+      "theme": "droits-devoirs",
+      "type": "knowledge",
+      "question": "Une personne est privée de ses droits civils et politiques pendant 5 ans suite à une condamnation. Parmi ces propositions laquelle est correcte ? Pendant 5 ans,...",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 6
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-133",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Parmi ces textes, lequel a été adopté sous Napoléon Ier ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 7
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-134",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Qui a été président de la Ve République ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 7
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-135",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Quel est l’objectif des lois scolaires de la IIIe République ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 7
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-136",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Que signifie la date du 14 juillet pour les Français ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 7
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-137",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Pourquoi l’année 1958 est importante pour la France ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 7
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-138",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Lequel de ces pays est un pays fondateur de l'Union Européenne ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 7
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-139",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Simone Veil est une figure importante de l’histoire française. Elle a notamment :",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 7
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-140",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Dans quelle région est située une partie des plages du débarquement ayant permis d'engager la libération de la France ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 7
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-141",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Dans quelle ville les rois de France étaient-ils couronnés ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 7
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-142",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Quel roi de France a été guillotiné pendant la Révolution française ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 7
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-143",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "En quelle année a débuté la Révolution française ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 7
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-144",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "En quelle année Napoléon Ier est-il devenu empereur ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 7
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-145",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Lequel de ces personnages a un lien avec la République française ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 7
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-146",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "De quand date l'appel à la résistance du général de Gaulle ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 7
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-147",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Qu'est-ce que la Shoah ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 7
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-148",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Quel pays a été une colonie française ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 7
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-149",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Qui a rendu l’école gratuite, laïque et obligatoire ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 7
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-150",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Depuis quand les Français élisent-ils le président de la République au suffrage universel direct ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 7
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-151",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "En quelle année l'Union européenne a-t-elle été fondée?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 7
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-152",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Quand a eu lieu la Seconde guerre mondiale ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 7
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-153",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Quand a eu lieu la Première guerre mondiale ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 7
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-154",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Sous quel président a été abolie la peine de mort en France ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 7
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-155",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Que célèbre-t-on le 8 mai ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 7
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-156",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Quelle est la première étape de la construction européenne en 1951 ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 7
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-157",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Qui était une figure de la Résistance française pendant la Seconde Guerre mondiale ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 7
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-158",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Le 11 novembre est un jour férié. À quoi correspond cette date ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 7
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-159",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Depuis quand l'esclavage a-t-il été aboli en France ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 7
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-160",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Qui a aboli l'esclavage en France ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 7
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-161",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Depuis quelle année l'école publique est-elle gratuite ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 7
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-162",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "En 1944, qu'est-ce qui a changé pour les femmes ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 7
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-163",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Quelle organisation a été créée en 1945 après la Seconde Guerre mondiale ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 8
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-164",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "En quelle année l'euro est-il devenu la monnaie officielle de la France ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 8
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-165",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Lors de la seconde guerre mondiale, à quelle date la ville de Paris a-t-elle été libérée ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 8
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-166",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Quel était le principal port français impliqué dans la traite négrière au XVIIIe siècle ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 8
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-167",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Quel célèbre philosophe des Lumières a dénoncé l'esclavage ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 8
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-168",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Quelle œuvre a été écrite par Victor Hugo ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 8
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-169",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Quel peintre est français ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 8
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-170",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Quel plat est une spécialité de la cuisine française ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 8
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-171",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Qui était Marie Curie ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 8
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-172",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Qui a peint \"La liberté guidant le peuple\" ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 8
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-173",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Dans quel grand musée parisien est exposée la Joconde ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 8
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-174",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Quel château célèbre se trouve près de Paris et symbolise le pouvoir royal de Louis XIV ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 8
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-175",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Où peut-on voir des peintures préhistoriques en France ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 8
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-176",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Quel peintre célèbre a peint les Nymphéas ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 8
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-177",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Pendant quelles journées peut-on visiter gratuitement des lieux culturels en France ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 8
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-178",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Que symbolise le 1er mai ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 8
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-179",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Qui était Monsieur Rouget de Lisle ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 8
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-180",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "À quelle occasion a été construite la Tour Eiffel ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 8
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-181",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Quelle chaîne de montagnes est située entre la France et l'Italie ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 8
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-182",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Qui était Molière ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 8
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-183",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Qui était Charles Baudelaire ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 8
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-184",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Qui était George Sand ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 8
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-185",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Qui était Simone de Beauvoir ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 8
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-186",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Qui était Albert Camus ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 8
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-187",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Qui était Marguerite Yourcenar ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 8
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-188",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Qui était Paul Cézanne ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 8
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-189",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Qui était Auguste Rodin ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 8
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-190",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Qui était un célèbre compositeur français ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 8
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-191",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Qui était Auguste Renoir ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 8
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-192",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Quel musée est situé à Paris ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 8
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-193",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Quel monument historique se trouve sur une île en Normandie ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 9
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-194",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Quelle ville française fait partie des 10 plus grandes métropoles du pays ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 9
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-195",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Quelle île fait partie des Antilles françaises ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 9
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-196",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Quelle île est française ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 9
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-197",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Quelle est la plus haute montagne de France ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 9
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-198",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Quelle île française est située dans l'océan indien ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 9
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-199",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Quel département français a une frontière avec le Brésil ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 9
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-200",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "De quelle ville française décolle la fusée Ariane ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 9
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-201",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Quelle mer ou océan borde la France métropolitaine ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 9
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-202",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Quelle mer se situe entre la France et l’Angleterre ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 9
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-203",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Quelle île est un département d'outre-mer français ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 9
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-204",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Qu'est-ce que la France d'outre-mer ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 9
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-205",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Quelle est la population approximative de la France en 2025 ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 9
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-206",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Quel est le principal port maritime de France ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 9
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-207",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Combien y a-t-il de régions en France métropolitaine ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 9
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-208",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Quelle chaîne de montagnes est située entre la France et l’Espagne ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 9
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-209",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Quelle île française se trouve au sud-est du continent africain ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 9
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-210",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Quel est le chef-lieu de la région Auvergne-Rhône-Alpes ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 9
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-211",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Quel est le chef-lieu de la région Bretagne ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 9
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-212",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Quel est le chef-lieu de la région Provence-Alpes-Côte d'Azur ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 9
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-213",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Quel est le 101ème département français depuis 2011 ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 9
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-214",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Quelle région française est réputée pour ses stations de ski ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 9
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-215",
+      "theme": "histoire-geo-culture",
+      "type": "knowledge",
+      "question": "Quel fleuve traverse Paris ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 9
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-216",
+      "theme": "vivre-en-france",
+      "type": "knowledge",
+      "question": "Où faut-il déclarer la naissance d'un enfant ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 10
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-217",
+      "theme": "vivre-en-france",
+      "type": "knowledge",
+      "question": "Quelle action peut réaliser le locataire d'un logement sans l'autorisation du propriétaire ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 10
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-218",
+      "theme": "vivre-en-france",
+      "type": "knowledge",
+      "question": "Quel mariage est reconnu légalement ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 10
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-219",
+      "theme": "vivre-en-france",
+      "type": "knowledge",
+      "question": "Le stationnement sur une place réservée aux personnes handicapées :",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 10
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-220",
+      "theme": "vivre-en-france",
+      "type": "knowledge",
+      "question": "Si une machine à laver est cassée, il est possible de :",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 10
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-221",
+      "theme": "vivre-en-france",
+      "type": "knowledge",
+      "question": "Dans quel cas faut-il déclarer son enfant au service d'état civil ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 10
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-222",
+      "theme": "vivre-en-france",
+      "type": "knowledge",
+      "question": "Quand faut-il déclarer son enfant au service d'état civil ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 10
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-223",
+      "theme": "vivre-en-france",
+      "type": "knowledge",
+      "question": "Quel numéro d'urgence permet d'appeler la police ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 10
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-224",
+      "theme": "vivre-en-france",
+      "type": "knowledge",
+      "question": "Quel numéro d'urgence permet d'appeler le SAMU ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 10
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-225",
+      "theme": "vivre-en-france",
+      "type": "knowledge",
+      "question": "Auprès de quelle institution les parents peuvent inscrire leurs enfants à l'école publique ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 10
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-226",
+      "theme": "vivre-en-france",
+      "type": "knowledge",
+      "question": "En cas de divorce, qui exerce l'autorité parentale ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 10
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-227",
+      "theme": "vivre-en-france",
+      "type": "knowledge",
+      "question": "Quelle aide permet aux personnes qui ont des difficultés financières d'avoir un avocat ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 10
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-228",
+      "theme": "vivre-en-france",
+      "type": "knowledge",
+      "question": "Qui peut demander le divorce de personnes mariées ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 10
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-229",
+      "theme": "vivre-en-france",
+      "type": "knowledge",
+      "question": "Auprès de quel organisme faut-il demander le remboursement des frais de santé ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 10
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-230",
+      "theme": "vivre-en-france",
+      "type": "knowledge",
+      "question": "La contraception :",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 10
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-231",
+      "theme": "vivre-en-france",
+      "type": "knowledge",
+      "question": "Qu’est-ce que le principe de confidentialité dans le domaine de la santé ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 10
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-232",
+      "theme": "vivre-en-france",
+      "type": "knowledge",
+      "question": "À quoi sert la carte Vitale ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 10
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-233",
+      "theme": "vivre-en-france",
+      "type": "knowledge",
+      "question": "À quoi sert une mutuelle santé ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 10
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-234",
+      "theme": "vivre-en-france",
+      "type": "knowledge",
+      "question": "Qu'est-ce que le tiers payant ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 10
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-235",
+      "theme": "vivre-en-france",
+      "type": "knowledge",
+      "question": "L'inscription à l'Assurance maladie est :",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 10
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-236",
+      "theme": "vivre-en-france",
+      "type": "knowledge",
+      "question": "L'avortement est-il possible en France ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 10
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-237",
+      "theme": "vivre-en-france",
+      "type": "knowledge",
+      "question": "Travailler sans être déclaré est :",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 10
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-238",
+      "theme": "vivre-en-france",
+      "type": "knowledge",
+      "question": "Qu'est-ce que le SMIC ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 10
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-239",
+      "theme": "vivre-en-france",
+      "type": "knowledge",
+      "question": "Quelle est la première démarche à réaliser pour chercher un emploi ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 10
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-240",
+      "theme": "vivre-en-france",
+      "type": "knowledge",
+      "question": "Quelle est la durée légale du temps de travail par semaine ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 10
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-241",
+      "theme": "vivre-en-france",
+      "type": "knowledge",
+      "question": "Qui peut demander un congé parental d'éducation ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 10
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-242",
+      "theme": "vivre-en-france",
+      "type": "knowledge",
+      "question": "Une personne étrangère, en situation régulière, peut créer son entreprise :",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 10
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-243",
+      "theme": "vivre-en-france",
+      "type": "knowledge",
+      "question": "Une femme peut-elle créer son entreprise ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 10
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-244",
+      "theme": "vivre-en-france",
+      "type": "knowledge",
+      "question": "Quels sont les textes qui définissent les règles au travail ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 10
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-245",
+      "theme": "vivre-en-france",
+      "type": "knowledge",
+      "question": "Quelles sont les affaires traitées par le conseil de prud'hommes ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 10
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-246",
+      "theme": "vivre-en-france",
+      "type": "knowledge",
+      "question": "Qui a le droit de se syndiquer ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 11
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-247",
+      "theme": "vivre-en-france",
+      "type": "knowledge",
+      "question": "Est-il possible de licencier une femme enceinte ou en congé maternité, en raison de sa grossesse ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 11
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-248",
+      "theme": "vivre-en-france",
+      "type": "knowledge",
+      "question": "L'instruction des enfants est obligatoire de :",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 11
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-249",
+      "theme": "vivre-en-france",
+      "type": "knowledge",
+      "question": "Des parents ne respectent pas l'obligation d'instruction pour leurs enfants. Quelle sanction maximale risquent-ils ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 11
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-250",
+      "theme": "vivre-en-france",
+      "type": "knowledge",
+      "question": "Quelle est la définition de l'autorité parentale ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 11
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-251",
+      "theme": "vivre-en-france",
+      "type": "knowledge",
+      "question": "Quel motif d'absence est accepté par l'école ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 11
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-252",
+      "theme": "vivre-en-france",
+      "type": "knowledge",
+      "question": "Jusqu'à quel âge l'école est-elle obligatoire ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 11
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-253",
+      "theme": "vivre-en-france",
+      "type": "knowledge",
+      "question": "À quel âge commence l'instruction obligatoire des enfants ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 11
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-254",
+      "theme": "vivre-en-france",
+      "type": "knowledge",
+      "question": "Comment s'appellent les établissements scolaires que les élèves intègrent après l'école élémentaire ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 11
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-255",
+      "theme": "vivre-en-france",
+      "type": "knowledge",
+      "question": "En tant que parent d'élève, il est possible de :",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 11
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-256",
+      "theme": "vivre-en-france",
+      "type": "knowledge",
+      "question": "Quelle instruction est prévue pour les enfants qui ne parlent pas français ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 11
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-257",
+      "theme": "vivre-en-france",
+      "type": "knowledge",
+      "question": "S'agissant de l'accueil des enfants en situation de handicap à l'école, laquelle des propositions est vraie ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 11
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-258",
+      "theme": "vivre-en-france",
+      "type": "knowledge",
+      "question": "Depuis le 1er juillet 2021, quelle est la durée du congé paternité ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 11
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    },
+    {
+      "id": "q-259",
+      "theme": "vivre-en-france",
+      "type": "knowledge",
+      "question": "Est-ce possible de punir physiquement ses enfants ?",
+      "questionSource": {
+        "doc": "questions-2025-12",
+        "page": 11
+      },
+      "origin": "official",
+      "needs_review": true,
+      "extractedAt": "2026-11-29T08:43:02.603Z"
+    }
+  ],
+  "transcribed": [
+    "q-015",
+    "q-020",
+    "q-024",
+    "q-080",
+    "q-086",
+    "q-091",
+    "q-131",
+    "q-135",
+    "q-137",
+    "q-139",
+    "q-149",
+    "q-168",
+    "q-202",
+    "q-208",
+    "q-231"
+  ],
+  "unparsed": []
+}

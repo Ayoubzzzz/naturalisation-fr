@@ -16,7 +16,8 @@
     "questions": "Questions officielles",
     "livret": "Livret du citoyen",
     "interview": "Entretien",
-    "news": "Actualités"
+    "news": "Actualités",
+    "marseillaise": "La Marseillaise"
   },
   "home": {
     "title": "Préparez votre naturalisation",
@@ -30,9 +31,10 @@
       "exam": "Passez un examen blanc chronométré, dans les conditions réelles.",
       "practice": "Révisez par thème. Les questions difficiles reviennent plus souvent.",
       "questions": "Consultez la liste officielle des questions de connaissance.",
-      "livret": "Lisez le Livret du citoyen 2026, chapitre par chapitre.",
+      "livret": "Révisez le Livret du citoyen 2026 avec une fiche par chapitre.",
       "interview": "Préparez les questions habituelles de l'entretien d'assimilation.",
-      "news": "Suivez les changements officiels (nouveaux textes, nouvelles listes)."
+      "news": "Suivez les changements officiels (nouveaux textes, nouvelles listes).",
+      "marseillaise": "Apprenez l'hymne national couplet par couplet : écoutez, complétez, retenez."
     },
     "statusVerified": "dont {n} déjà vérifiées"
   },
@@ -50,7 +52,6 @@
     "intro": "40 questions, 45 minutes, 32 bonnes réponses pour réussir. Vous pouvez revenir sur une question avant de terminer.",
     "notReadyTitle": "L'examen blanc n'est pas encore disponible",
     "noBlueprint": "La répartition officielle des questions (par thème et par type) n'est pas encore intégrée. Elle doit venir du texte officiel qui fixe le déroulement de l'examen.",
-    
     "notEnough": "Il n'y a pas encore assez de questions vérifiées pour composer un examen conforme :",
     "shortfall": "{theme} ({type}) : {available} sur {needed}",
     "meanwhile": "En attendant, vous pouvez vous entraîner sur les questions officielles.",
@@ -140,17 +141,41 @@
   },
   "interview": {
     "title": "Entretien d'assimilation",
-    "intro": "En préfecture, un agent vérifie votre connaissance des valeurs de la République, de l'histoire et de la vie en France, et parle avec vous de votre parcours. Voici des questions fréquentes et des conseils pour vous préparer.",
+    "intro": "En préfecture, un agent vérifie votre connaissance des valeurs de la République, de l'histoire et de la vie en France, et parle avec vous de votre parcours. Entraînez-vous à l'oral : écoutez la question, répondez à voix haute, enregistrez-vous si vous voulez, puis comparez avec la réponse modèle.",
     "draft": "Conseils rédigés par nos soins, en cours de relecture",
     "tips": "Conseils",
     "outline": "Pistes pour construire votre réponse",
     "drill": "S'entraîner à l'oral",
-    "drillHelp": "Une question au hasard. Répondez à voix haute, puis comparez avec les conseils.",
-    "drillNext": "Autre question",
-    "drillReveal": "Voir les conseils",
+    "drillHelp": "Les questions que vous maîtrisez moins reviennent plus souvent (répétition espacée).",
+    "drillNext": "Question suivante",
+    "drillReveal": "Voir la réponse modèle",
     "timer": "Chrono",
     "allCategories": "Toutes les catégories",
-    "legal": "Ces conseils sont généraux. Pour une question sur votre dossier, contactez votre préfecture."
+    "legal": "Ces conseils sont généraux. Pour une question sur votre dossier, contactez votre préfecture.",
+    "listen": "Écouter la question",
+    "autoRead": "Lire chaque question à voix haute",
+    "answerAloud": "Répondez à voix haute, comme devant l'agent.",
+    "record": "Enregistrer ma réponse",
+    "stopRecord": "Arrêter l'enregistrement",
+    "recording": "Enregistrement en cours…",
+    "myRecording": "Ma réponse",
+    "deleteRecording": "Supprimer l'enregistrement",
+    "recordPrivacy": "L'enregistrement reste sur cet appareil, dans cette page : il n'est jamais envoyé ni conservé.",
+    "noMic": "Impossible d'utiliser le micro (refusé ou absent). Vous pouvez répondre à voix haute sans enregistrer.",
+    "modelAnswer": "Réponse modèle",
+    "listenModel": "Écouter la réponse modèle",
+    "templateNote": "C'est un modèle : remplacez les [crochets] par votre propre histoire, avec vos mots. Vos réponses doivent correspondre à votre dossier.",
+    "factQcm": "S'entraîner en QCM sur ce sujet",
+    "rate": "Comment s'est passée votre réponse ?",
+    "rateGood": "Bien répondu",
+    "rateMedium": "Hésitant",
+    "rateBad": "À retravailler",
+    "kinds": {
+      "personal": "Personnelle",
+      "opinion": "Valeurs",
+      "fact": "Connaissances"
+    },
+    "sessionDone": "Vous avez fait le tour des questions de cette catégorie. Recommencez quand vous voulez : les plus difficiles reviendront en premier."
   },
   "news": {
     "title": "Actualités officielles",
@@ -185,5 +210,65 @@
   "draft": {
     "badge": "À vérifier",
     "explain": "Cette réponse a été rédigée à partir des sources officielles mais n'a pas encore été relue. En cas de doute, la source officielle fait foi."
+  },
+  "marseillaise": {
+    "title": "Apprendre La Marseillaise",
+    "intro": "Apprenez l'hymne national couplet par couplet, en quatre étapes : écouter, compléter, remettre dans l'ordre, puis écrire de mémoire. Commencez par le 1er couplet et le refrain : ce sont eux que l'on chante lors des cérémonies.",
+    "credit": "Paroles : {author} ({year}), domaine public. Texte du Livret du citoyen 2026, p. {page}.",
+    "section": "Partie à apprendre",
+    "mastered": "maîtrisé",
+    "steps": {
+      "listen": "1. Écouter",
+      "cloze": "2. Compléter",
+      "order": "3. Remettre dans l'ordre",
+      "recall": "4. De mémoire"
+    },
+    "listen": {
+      "intro": "Lisez les paroles pendant que la voix les lit. La ligne en cours est surlignée. En mode « Répéter », une pause vous laisse redire chaque vers à voix haute.",
+      "play": "Écouter",
+      "stop": "Arrêter",
+      "repeat": "Répéter après chaque vers",
+      "withRefrain": "Enchaîner avec le refrain",
+      "speed": "Vitesse",
+      "slow": "Lente",
+      "normal": "Normale",
+      "voiceNote": "La voix de synthèse de votre navigateur lit le texte : elle ne chante pas. Pour la mélodie, écoutez l'enregistrement ci-dessous s'il est disponible, ou une interprétation officielle.",
+      "noSpeech": "Votre navigateur ne sait pas lire le texte à voix haute. Vous pouvez quand même lire les paroles et passer aux exercices.",
+      "noVoice": "Aucune voix française n'est installée : la lecture peut avoir un accent étranger.",
+      "recording": "Enregistrement chanté",
+      "bis": "bis"
+    },
+    "cloze": {
+      "intro": "Écrivez les mots manquants. À chaque niveau, plus de mots disparaissent.",
+      "level": "Niveau {n} sur 3",
+      "check": "Vérifier",
+      "next": "Niveau suivant",
+      "retry": "Recommencer ce niveau",
+      "allRight": "Tout est juste !",
+      "score": "{ok} mots justes sur {total}.",
+      "accents": "Juste, attention aux accents : « {word} ».",
+      "reveal": "Voir la réponse",
+      "missing": "Mot manquant, ligne {line}",
+      "done": "Bravo, vous avez complété les trois niveaux."
+    },
+    "order": {
+      "intro": "Les vers sont mélangés. Remettez-les dans le bon ordre avec les boutons.",
+      "up": "Monter",
+      "down": "Descendre",
+      "check": "Vérifier",
+      "right": "Bon ordre !",
+      "wrong": "Pas encore : les vers en rouge ne sont pas à leur place.",
+      "shuffle": "Mélanger à nouveau"
+    },
+    "recall": {
+      "intro": "Écrivez la partie de mémoire, sans regarder. La ponctuation et les accents ne comptent pas.",
+      "label": "Votre texte",
+      "check": "Vérifier",
+      "score": "{pct} % des mots retrouvés.",
+      "great": "Excellent, vous la connaissez par cœur !",
+      "legend": "Les mots soulignés en rouge manquent ou sont faux.",
+      "retry": "Réessayer"
+    },
+    "missing": "Les paroles ne sont pas encore disponibles."
   }
 }

@@ -2,7 +2,7 @@
 import { readFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { z } from "zod";
-import { ExamBlueprint, InterviewPrompt, LivretIndex, NewsEntry, Question, RawQuestionFile, SourcesManifest } from "../schemas/index.ts";
+import { ExamBlueprint, InterviewPrompt, LivretIndex, Marseillaise, NewsEntry, Question, RawQuestionFile, SourcesManifest } from "../schemas/index.ts";
 
 const checks: [string, z.ZodTypeAny][] = [
   ["content/sources.json", SourcesManifest],
@@ -12,6 +12,7 @@ const checks: [string, z.ZodTypeAny][] = [
   ["content/interview/prompts.json", z.array(InterviewPrompt)],
   ["content/news/news.json", z.array(NewsEntry)],
   ["content/livret/index.json", LivretIndex],
+  ["content/marseillaise.json", Marseillaise],
 ];
 
 let failed = 0;
@@ -39,5 +40,14 @@ if (existsSync("content/livret/index.json")) {
   const chapters: { id: string }[] = JSON.parse(await readFile("content/livret/index.json", "utf8"));
   for (const c of chapters)
     if (!existsSync(`content/livret/${c.id}.md`)) { failed++; console.error(`✗ content/livret/${c.id}.md is missing`); }
+}
+if (existsSync("content/interview/prompts.json") && existsSync("content/questions/raw.json")) {
+  const known = new Set<string>();
+  for (const q of JSON.parse(await readFile("content/questions/raw.json", "utf8")).questions) known.add(q.id);
+  if (existsSync("content/questions/questions.json"))
+    for (const q of JSON.parse(await readFile("content/questions/questions.json", "utf8"))) known.add(q.id);
+  for (const p of JSON.parse(await readFile("content/interview/prompts.json", "utf8")))
+    for (const id of p.linkedQuestionIds ?? [])
+      if (!known.has(id)) { failed++; console.error(`✗ interview ${p.id} links unknown question ${id}`); }
 }
 process.exit(failed ? 1 : 0);

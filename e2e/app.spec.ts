@@ -89,3 +89,38 @@ test("about: progress can be erased", async ({ page }) => {
   await page.getByRole("button", { name: "Oui" }).click();
   await expect(page.getByText("Votre progression a été effacée.")).toBeVisible();
 });
+
+test("marseillaise: steps work and recall scores the refrain", async ({ page }) => {
+  await page.goto("/marseillaise/");
+  await expect(page.getByRole("heading", { name: "Apprendre La Marseillaise" })).toBeVisible();
+  await expect(page.getByText("Allons enfants de la Patrie,")).toBeVisible();
+  await page.getByLabel("Partie à apprendre").selectOption({ label: "Refrain" });
+
+  await page.getByRole("tab", { name: /Compléter/ }).click();
+  const blanks = page.getByRole("textbox");
+  expect(await blanks.count()).toBeGreaterThan(0);
+  await blanks.first().fill("zzz");
+  await page.getByRole("button", { name: "Vérifier" }).click();
+  await expect(page.getByRole("status")).toContainText("mots justes");
+
+  await page.getByRole("tab", { name: /Remettre dans l'ordre/ }).click();
+  await page.getByRole("button", { name: "Vérifier" }).click();
+  await expect(page.getByRole("status")).toContainText("Pas encore");
+
+  await page.getByRole("tab", { name: /De mémoire/ }).click();
+  await page.getByLabel("Votre texte").fill("Aux armes citoyens, formez vos bataillons, marchons marchons, qu'un sang impur abreuve nos sillons");
+  await page.getByRole("button", { name: "Vérifier" }).click();
+  await expect(page.getByRole("status")).toContainText("par cœur");
+  await expect(page.getByRole("tab", { name: /De mémoire/ })).toContainText("✓");
+});
+
+test("interview: oral drill shows the model answer and moves on after a self-rating", async ({ page }) => {
+  await page.goto("/entretien/");
+  await page.getByRole("button", { name: "Commencer" }).click();
+  await expect(page.getByText("Question d'entretien factice ?").first()).toBeVisible();
+  await page.getByRole("button", { name: "Voir la réponse modèle" }).click();
+  await expect(page.getByText("Réponse modèle factice avec [crochets].").first()).toBeVisible();
+  await expect(page.getByRole("link", { name: "S'entraîner en QCM sur ce sujet" }).first()).toHaveAttribute("href", "/entrainement/?ids=q-001");
+  await page.getByRole("button", { name: "Bien répondu" }).click();
+  await expect(page.getByText("Vous avez fait le tour")).toBeVisible();
+});

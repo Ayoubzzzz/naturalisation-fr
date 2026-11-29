@@ -137,6 +137,10 @@ export const InterviewPrompt = z.object({
   question: z.string(),
   tips: z.array(z.string()),
   sampleAnswerOutline: z.array(z.string()),
+  /** personal: the model answer is a template with [brackets]; opinion: values; fact: knowledge, linked to the QCM. */
+  kind: z.enum(["personal", "opinion", "fact"]),
+  modelAnswer: z.string().min(1),
+  linkedQuestionIds: z.array(z.string().regex(/^(q|c)-\d{3,}$/)),
   origin: Origin,
   needs_review: z.boolean(),
   sources: z.array(SourceRef),
@@ -177,3 +181,20 @@ export const ExamBlueprint = z.object({
 
 export type RawQuestion = z.infer<typeof RawQuestion>;
 export type Question = z.infer<typeof Question>;
+
+/** La Marseillaise, learned couplet by couplet. Lyrics are public domain (Livret 2026, p. 9). */
+export const Marseillaise = z.object({
+  title: z.string(),
+  author: z.string(),
+  year: z.number().int(),
+  source: z.object({ doc: z.literal("livret-2026"), page: z.number().int().positive() }),
+  note: z.string(),
+  refrain: z.array(z.string().min(1)).min(1),
+  couplets: z.array(z.array(z.string().min(1)).min(1)).min(1),
+  /** Optional sung recording, only with a licence that allows reuse, credited on the page. */
+  audio: z
+    .object({ file: z.string().regex(/^\/audio\/[\w.-]+\.(mp3|ogg|oga|opus)$/), credit: z.string(), licence: z.string(), url: z.string().url() })
+    .optional(),
+  needs_review: z.boolean(),
+  reviewNote: z.string().optional(),
+});

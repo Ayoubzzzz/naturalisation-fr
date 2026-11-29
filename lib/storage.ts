@@ -37,6 +37,7 @@ export function saveProgress(p: Progress): boolean {
 export function clearProgress() {
   try {
     window.localStorage.removeItem(STORAGE_KEY);
+    window.localStorage.removeItem("nfr:marseillaise:v1");
   } catch {
     /* nothing stored */
   }

@@ -10,6 +10,7 @@ import {
   ExamBlueprint,
   InterviewPrompt,
   LivretIndex,
+  Marseillaise,
   NewsEntry,
   Question,
   RawQuestionFile,
@@ -110,6 +111,10 @@ export function getInterviewPrompts(): InterviewPromptT[] {
 
 export function getNews(): NewsEntryT[] {
   return (load("news/news.json", z.array(NewsEntry)) ?? []).sort((a, b) => b.date.localeCompare(a.date));
+}
+
+export function getMarseillaise() {
+  return load("marseillaise.json", Marseillaise);
 }
 
 /** Livret chapters: metadata in livret/index.json, text in livret/<id>.md. */

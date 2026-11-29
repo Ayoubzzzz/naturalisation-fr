@@ -11,6 +11,11 @@
   ],
   "origin": "custom",
   "needs_review": true,
-  "sources": []
+  "sources": [],
+  "kind": "personal",
+  "modelAnswer": "Réponse modèle factice avec [crochets].",
+  "linkedQuestionIds": [
+   "q-001"
+  ]
  }
 ]

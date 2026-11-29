@@ -9,6 +9,7 @@ export const NAV = [
   { href: "/entrainement/", label: t.nav.practice },
   { href: "/questions/", label: t.nav.questions },
   { href: "/livret/", label: t.nav.livret },
+  { href: "/marseillaise/", label: t.nav.marseillaise },
   { href: "/entretien/", label: t.nav.interview },
   { href: "/actualites/", label: t.nav.news },
 ];

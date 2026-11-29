@@ -1,0 +1,33 @@
+[
+  {
+    "id": "2026-07-livret",
+    "date": "2026-07-16",
+    "title": "Nouveau Livret du citoyen 2026",
+    "summary": "Le Ministère de l'Intérieur publie la version 2026 du Livret du citoyen (PDF de juillet 2026), approuvée par arrêté (INTV2612527A). Elle remplace la version de 2022.",
+    "officialUrl": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/livret-du-citoyen.html",
+    "affects": [
+      "livret-2026",
+      "arrete-livret-2026"
+    ]
+  },
+  {
+    "id": "2026-01-questions",
+    "date": "2026-01-12",
+    "title": "Liste officielle des questions de connaissance",
+    "summary": "Publication de la liste des questions de connaissance de l'examen civique, mention naturalisation (version du 12 décembre 2025). La liste ne contient pas les réponses.",
+    "officialUrl": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+    "affects": [
+      "questions-2025-12"
+    ]
+  },
+  {
+    "id": "2026-01-charte",
+    "date": "2026-01-12",
+    "title": "Charte des droits et devoirs du citoyen français",
+    "summary": "La Charte des droits et devoirs du citoyen français est publiée sur le site du Ministère de l'Intérieur.",
+    "officialUrl": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/charte-des-droits-et-devoirs-du-citoyen-francais.html",
+    "affects": [
+      "charte"
+    ]
+  }
+]

@@ -1,0 +1,16 @@
+[
+ {
+  "id": "i-001",
+  "category": "Catégorie test",
+  "question": "Question d'entretien factice ?",
+  "tips": [
+   "Conseil test"
+  ],
+  "sampleAnswerOutline": [
+   "Étape test"
+  ],
+  "origin": "custom",
+  "needs_review": true,
+  "sources": []
+ }
+]

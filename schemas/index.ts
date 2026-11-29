@@ -101,6 +101,9 @@ export const LivretChapter = z.object({
   source: z.object({ doc: z.literal("livret-2026"), pageStart: z.number().int().positive(), pageEnd: z.number().int().positive() }),
 });
 
+/** content/livret/index.json: chapter metadata; the text is in content/livret/<id>.md. */
+export const LivretIndex = z.array(LivretChapter.omit({ markdown: true }).extend({ id: z.string().regex(/^[a-z0-9-]+$/) }));
+
 export const InterviewPrompt = z.object({
   id: z.string(),
   category: z.string(),

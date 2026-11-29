@@ -1,0 +1,40 @@
+{
+ "total": 40,
+ "passMark": 32,
+ "durationMinutes": 45,
+ "mix": [
+  {
+   "theme": "principes-valeurs",
+   "type": "knowledge",
+   "count": 8
+  },
+  {
+   "theme": "institutions",
+   "type": "knowledge",
+   "count": 8
+  },
+  {
+   "theme": "droits-devoirs",
+   "type": "knowledge",
+   "count": 8
+  },
+  {
+   "theme": "histoire-geo-culture",
+   "type": "knowledge",
+   "count": 8
+  },
+  {
+   "theme": "vivre-en-france",
+   "type": "knowledge",
+   "count": 8
+  }
+ ],
+ "sources": [
+  {
+   "doc": "livret-2026",
+   "page": 1,
+   "quote": "Répartition factice pour les tests"
+  }
+ ],
+ "needs_review": false
+}

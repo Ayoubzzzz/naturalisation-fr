@@ -3,18 +3,30 @@
   "version": "1.0.0",
   "description": "Préparation à l examen civique et à l entretien de naturalisation (non officiel)",
   "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "serve": "node scripts/serve.mjs out 4173",
     "extract:questions": "tsx scripts/extract/questions.ts",
     "validate": "tsx scripts/validate.ts",
     "typecheck": "tsc --noEmit",
-    "test": "vitest run"
+    "test": "vitest run",
+    "e2e": "playwright test"
   },
   "license": "ISC",
   "dependencies": {
+    "next": "^16.4.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "zod": "^3.25.76"
   },
   "devDependencies": {
+    "@playwright/test": "^1.63.0",
+    "@tailwindcss/postcss": "^4.3.5",
     "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
     "pdfjs-dist": "^4.10.38",
+    "tailwindcss": "^4.3.5",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
     "vitest": "^5.1.2"

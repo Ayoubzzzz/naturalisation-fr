@@ -1,0 +1,19 @@
+[
+ {
+  "id": "chapitre-test",
+  "part": "Partie de test",
+  "title": "Chapitre de test",
+  "keyPoints": [
+   "Point clé de test"
+  ],
+  "linkedQuestionIds": [
+   "c-001",
+   "c-002"
+  ],
+  "source": {
+   "doc": "livret-2026",
+   "pageStart": 1,
+   "pageEnd": 2
+  }
+ }
+]

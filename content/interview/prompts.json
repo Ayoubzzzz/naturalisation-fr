@@ -1,0 +1,240 @@
+[
+  {
+    "id": "i-001",
+    "category": "Parcours personnel",
+    "question": "Pouvez-vous vous présenter ?",
+    "tips": [
+      "Restez simple : nom, âge, situation familiale, métier.",
+      "Parlez calmement, avec vos propres mots.",
+      "Vos réponses doivent correspondre à votre dossier."
+    ],
+    "sampleAnswerOutline": [
+      "Qui vous êtes",
+      "Depuis quand vous vivez en France",
+      "Votre situation actuelle (travail, famille)"
+    ],
+    "origin": "custom",
+    "needs_review": true,
+    "sources": []
+  },
+  {
+    "id": "i-002",
+    "category": "Parcours personnel",
+    "question": "Depuis quand vivez-vous en France et pourquoi êtes-vous venu(e) ?",
+    "tips": [
+      "Donnez les dates principales sans hésiter : relisez votre dossier avant l'entretien.",
+      "Soyez honnête : l'agent a votre dossier sous les yeux."
+    ],
+    "sampleAnswerOutline": [
+      "Date d'arrivée",
+      "Raison de l'arrivée",
+      "Étapes importantes depuis"
+    ],
+    "origin": "custom",
+    "needs_review": true,
+    "sources": []
+  },
+  {
+    "id": "i-003",
+    "category": "Parcours personnel",
+    "question": "Quel est votre métier ? Comment se passe votre travail ?",
+    "tips": [
+      "Décrivez concrètement ce que vous faites.",
+      "Vous pouvez parler de vos projets professionnels."
+    ],
+    "sampleAnswerOutline": [
+      "Votre poste et votre employeur",
+      "Ce que vous faites au quotidien",
+      "Vos projets"
+    ],
+    "origin": "custom",
+    "needs_review": true,
+    "sources": []
+  },
+  {
+    "id": "i-004",
+    "category": "Motivation",
+    "question": "Pourquoi souhaitez-vous devenir français(e) ?",
+    "tips": [
+      "C'est souvent la question la plus importante : préparez-la, mais ne la récitez pas.",
+      "Parlez de votre attachement à la France et à ses valeurs, avec des exemples de votre vie."
+    ],
+    "sampleAnswerOutline": [
+      "Votre lien avec la France",
+      "Ce que la nationalité représente pour vous",
+      "Un exemple concret"
+    ],
+    "origin": "custom",
+    "needs_review": true,
+    "sources": []
+  },
+  {
+    "id": "i-005",
+    "category": "Motivation",
+    "question": "Que représente pour vous la nationalité française ?",
+    "tips": [
+      "Évitez les réponses purement pratiques (passeport, démarches).",
+      "Parlez des droits et aussi des devoirs du citoyen."
+    ],
+    "sampleAnswerOutline": [
+      "Des droits (par exemple voter)",
+      "Des devoirs",
+      "Un sentiment d'appartenance"
+    ],
+    "origin": "custom",
+    "needs_review": true,
+    "sources": []
+  },
+  {
+    "id": "i-006",
+    "category": "Valeurs de la République",
+    "question": "Quelle est la devise de la République ? Que signifie-t-elle pour vous ?",
+    "tips": [
+      "Révisez ce thème dans le Livret du citoyen 2026.",
+      "Illustrez chaque mot par un exemple de la vie quotidienne."
+    ],
+    "sampleAnswerOutline": [
+      "Citer la devise",
+      "Expliquer chaque mot simplement",
+      "Un exemple pour chacun"
+    ],
+    "origin": "custom",
+    "needs_review": true,
+    "sources": []
+  },
+  {
+    "id": "i-007",
+    "category": "Valeurs de la République",
+    "question": "Que signifie pour vous la laïcité ?",
+    "tips": [
+      "Révisez la définition dans le Livret du citoyen 2026.",
+      "Donnez un exemple concret (école, services publics)."
+    ],
+    "sampleAnswerOutline": [
+      "Une définition simple",
+      "Ce que cela garantit",
+      "Un exemple"
+    ],
+    "origin": "custom",
+    "needs_review": true,
+    "sources": []
+  },
+  {
+    "id": "i-008",
+    "category": "Valeurs de la République",
+    "question": "Que pensez-vous de l'égalité entre les femmes et les hommes ?",
+    "tips": [
+      "Répondez avec sincérité et avec des exemples (travail, famille, droits).",
+      "Révisez ce thème dans le Livret du citoyen 2026."
+    ],
+    "sampleAnswerOutline": [
+      "Votre position",
+      "Ce que dit la loi (voir le Livret)",
+      "Un exemple de votre vie"
+    ],
+    "origin": "custom",
+    "needs_review": true,
+    "sources": []
+  },
+  {
+    "id": "i-009",
+    "category": "Droits et devoirs",
+    "question": "Pouvez-vous citer des droits et des devoirs du citoyen français ?",
+    "tips": [
+      "Préparez deux ou trois exemples de chaque.",
+      "La Charte des droits et devoirs du citoyen français est une bonne base."
+    ],
+    "sampleAnswerOutline": [
+      "Deux ou trois droits",
+      "Deux ou trois devoirs",
+      "Pourquoi ils vont ensemble"
+    ],
+    "origin": "custom",
+    "needs_review": true,
+    "sources": []
+  },
+  {
+    "id": "i-010",
+    "category": "Vie en France",
+    "question": "Comment vous êtes-vous intégré(e) dans votre quartier ou votre ville ?",
+    "tips": [
+      "Parlez de votre vie réelle : voisins, associations, école des enfants, sport, bénévolat.",
+      "Il n'y a pas de bonne réponse unique : soyez concret."
+    ],
+    "sampleAnswerOutline": [
+      "Votre ville",
+      "Vos activités",
+      "Vos relations avec les autres"
+    ],
+    "origin": "custom",
+    "needs_review": true,
+    "sources": []
+  },
+  {
+    "id": "i-011",
+    "category": "Vie en France",
+    "question": "Que faites-vous pendant votre temps libre ?",
+    "tips": [
+      "C'est l'occasion de montrer votre vie en France : lectures, sorties, visites, activités.",
+      "Si vous avez visité des lieux en France, parlez-en."
+    ],
+    "sampleAnswerOutline": [
+      "Vos loisirs",
+      "Un lieu que vous avez visité",
+      "Ce qui vous plaît"
+    ],
+    "origin": "custom",
+    "needs_review": true,
+    "sources": []
+  },
+  {
+    "id": "i-012",
+    "category": "Vie en France",
+    "question": "Parlez-nous d'un aspect de la culture française qui vous plaît.",
+    "tips": [
+      "Choisissez un sujet que vous connaissez vraiment (un livre, un film, une région, une fête).",
+      "Mieux vaut un exemple précis qu'une liste."
+    ],
+    "sampleAnswerOutline": [
+      "Votre choix",
+      "Pourquoi il vous plaît",
+      "Ce que vous en avez appris"
+    ],
+    "origin": "custom",
+    "needs_review": true,
+    "sources": []
+  },
+  {
+    "id": "i-013",
+    "category": "Histoire et institutions",
+    "question": "Qui est le Président de la République ? Le Premier ministre ? Le maire de votre commune ?",
+    "tips": [
+      "Vérifiez les noms juste avant l'entretien, sur des sites officiels : ils peuvent changer.",
+      "Connaissez aussi le nom de votre commune et de votre département."
+    ],
+    "sampleAnswerOutline": [
+      "Les noms actuels",
+      "Le rôle de chacun en une phrase"
+    ],
+    "origin": "custom",
+    "needs_review": true,
+    "sources": []
+  },
+  {
+    "id": "i-014",
+    "category": "Histoire et institutions",
+    "question": "Pouvez-vous citer un événement important de l'histoire de France ?",
+    "tips": [
+      "Choisissez un événement que vous pouvez expliquer en quelques phrases.",
+      "Révisez la partie histoire du Livret du citoyen 2026."
+    ],
+    "sampleAnswerOutline": [
+      "L'événement et sa date",
+      "Ce qui s'est passé",
+      "Pourquoi il est important aujourd'hui"
+    ],
+    "origin": "custom",
+    "needs_review": true,
+    "sources": []
+  }
+]

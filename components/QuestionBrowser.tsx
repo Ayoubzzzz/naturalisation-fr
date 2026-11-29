@@ -3,7 +3,7 @@ import { useMemo, useState } from "react";
 import { t } from "@/i18n";
 import { fmt, matches } from "@/lib/text";
 import type { StudyItem } from "@/lib/types";
-import { PendingNotice, Sources, TypeTag } from "./bits";
+import { DraftNote, PendingNotice, Sources, TypeTag } from "./bits";
 
 export function QuestionBrowser({ items, themes }: { items: StudyItem[]; themes: { id: string; label: string }[] }) {
   const [query, setQuery] = useState("");
@@ -63,8 +63,14 @@ export function QuestionBrowser({ items, themes }: { items: StudyItem[]; themes:
                   <span className="font-semibold">{t.exam.correctAnswer} : </span>
                   {i.choices[i.correctIndex]}
                 </p>
-                {i.explanation && <p className="mt-1">{i.explanation}</p>}
+                {i.explanation && (
+                  <p className="mt-1">
+                    <span className="font-semibold">{t.practice.why} </span>
+                    {i.explanation}
+                  </p>
+                )}
                 <Sources sources={i.sources} />
+                {i.draft && <DraftNote />}
               </details>
             )}
           </li>

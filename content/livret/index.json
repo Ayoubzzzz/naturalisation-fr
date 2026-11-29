@@ -1,1 +1,481 @@
-[]
+[
+ {
+  "id": "devise-symboles",
+  "part": "Partie 1 · Principes et valeurs de la République",
+  "title": "La devise et les symboles de la République",
+  "keyPoints": [
+   "La devise de la République est « Liberté, Égalité, Fraternité ».",
+   "Le drapeau est bleu, blanc, rouge ; l'hymne national est La Marseillaise (Rouget de Lisle, 1792).",
+   "Marianne est la représentation symbolique de la République.",
+   "La fête nationale a lieu chaque 14 juillet depuis 1880."
+  ],
+  "linkedQuestionIds": [
+   "q-001",
+   "q-002",
+   "q-004",
+   "q-007",
+   "q-008",
+   "q-009",
+   "q-013",
+   "q-014",
+   "q-015",
+   "q-016",
+   "q-019",
+   "q-021",
+   "q-022",
+   "q-032",
+   "q-099",
+   "q-115",
+   "c-001"
+  ],
+  "source": {
+   "doc": "livret-2026",
+   "pageStart": 6,
+   "pageEnd": 9
+  }
+ },
+ {
+  "id": "principes",
+  "part": "Partie 1 · Principes et valeurs de la République",
+  "title": "Les principes de la République",
+  "keyPoints": [
+   "La laïcité garantit la liberté de croire ou de ne pas croire et impose la neutralité de l'État.",
+   "Le blasphème n'est pas un délit ; la diffamation, l'injure et l'appel à la haine sont interdits.",
+   "Les agents publics ne peuvent pas montrer leur religion au travail ; les usagers le peuvent.",
+   "À l'école publique, les signes religieux ostensibles sont interdits aux élèves (loi du 15 mars 2004)."
+  ],
+  "linkedQuestionIds": [
+   "q-020",
+   "q-023",
+   "q-024",
+   "q-025",
+   "q-026",
+   "q-028",
+   "q-029",
+   "q-030",
+   "q-031",
+   "q-034",
+   "q-035",
+   "q-036",
+   "q-037",
+   "q-038",
+   "q-040",
+   "q-041",
+   "q-045",
+   "q-100",
+   "q-124",
+   "q-126",
+   "c-002",
+   "c-003",
+   "c-004",
+   "c-008"
+  ],
+  "source": {
+   "doc": "livret-2026",
+   "pageStart": 10,
+   "pageEnd": 14
+  }
+ },
+ {
+  "id": "democratie",
+  "part": "Partie 2 · Système institutionnel et politique",
+  "title": "Démocratie et État de droit",
+  "keyPoints": [
+   "Le Président de la République est élu pour 5 ans au suffrage universel direct.",
+   "Le Parlement est composé de l'Assemblée nationale et du Sénat ; il vote la loi.",
+   "Le pouvoir est séparé entre l'exécutif, le législatif et le judiciaire."
+  ],
+  "linkedQuestionIds": [
+   "q-039",
+   "q-040",
+   "q-042",
+   "q-043",
+   "q-044",
+   "q-049",
+   "q-050",
+   "q-052",
+   "q-053",
+   "q-054",
+   "q-055",
+   "q-056",
+   "q-058",
+   "q-059",
+   "q-060",
+   "q-061",
+   "q-062",
+   "q-064",
+   "q-069",
+   "q-071",
+   "q-072",
+   "q-076",
+   "q-077",
+   "q-132",
+   "q-162"
+  ],
+  "source": {
+   "doc": "livret-2026",
+   "pageStart": 16,
+   "pageEnd": 18
+  }
+ },
+ {
+  "id": "organisation-territoriale",
+  "part": "Partie 2 · Système institutionnel et politique",
+  "title": "Organisation territoriale et Union européenne",
+  "keyPoints": [
+   "La France compte 18 régions (13 en métropole, 5 en outre-mer) et 101 départements.",
+   "Mayotte est le département le plus récent (2011).",
+   "L'Union européenne est créée en 1992 (traité de Maastricht) ; l'euro circule depuis 2002."
+  ],
+  "linkedQuestionIds": [
+   "q-042",
+   "q-045",
+   "q-046",
+   "q-047",
+   "q-057",
+   "q-065",
+   "q-066",
+   "q-067",
+   "q-068",
+   "q-073",
+   "q-074",
+   "q-075",
+   "q-079",
+   "q-081",
+   "q-082",
+   "q-083",
+   "q-084",
+   "q-085",
+   "q-086",
+   "q-087",
+   "q-088",
+   "q-089",
+   "q-090",
+   "q-091",
+   "q-092",
+   "q-093",
+   "q-094",
+   "q-095",
+   "q-138",
+   "q-151",
+   "q-156",
+   "q-164",
+   "q-195",
+   "q-203",
+   "q-204",
+   "q-207",
+   "q-213"
+  ],
+  "source": {
+   "doc": "livret-2026",
+   "pageStart": 19,
+   "pageEnd": 23
+  }
+ },
+ {
+  "id": "droits-fondamentaux",
+  "part": "Partie 3 · Droits et devoirs des citoyens",
+  "title": "Les droits fondamentaux",
+  "keyPoints": [
+   "Les droits fondamentaux sont protégés par la Constitution et ses textes associés.",
+   "La liberté de recourir à l'IVG est garantie par la Constitution depuis le 8 mars 2024.",
+   "L'aide juridictionnelle et le Défenseur des droits aident à faire valoir ses droits."
+  ],
+  "linkedQuestionIds": [
+   "q-005",
+   "q-006",
+   "q-063",
+   "q-078",
+   "q-097",
+   "q-101",
+   "q-102",
+   "q-103",
+   "q-104",
+   "q-105",
+   "q-108",
+   "q-109",
+   "q-110",
+   "q-111",
+   "q-124",
+   "q-131",
+   "q-133",
+   "q-172",
+   "q-227",
+   "q-230",
+   "q-236",
+   "c-006",
+   "c-013"
+  ],
+  "source": {
+   "doc": "livret-2026",
+   "pageStart": 25,
+   "pageEnd": 31
+  }
+ },
+ {
+  "id": "devoirs",
+  "part": "Partie 3 · Droits et devoirs des citoyens",
+  "title": "Les obligations et devoirs des citoyens",
+  "keyPoints": [
+   "Toute personne majeure doit déclarer ses revenus et payer ses impôts.",
+   "Le citoyen a le devoir de concourir à la défense nationale et de participer aux jurys d'assises.",
+   "Chacun doit contribuer à la protection de l'environnement (Charte de 2004)."
+  ],
+  "linkedQuestionIds": [
+   "q-003",
+   "q-004",
+   "q-011",
+   "q-051",
+   "q-052",
+   "q-064",
+   "q-117",
+   "q-118",
+   "q-122",
+   "q-127",
+   "q-128",
+   "c-009"
+  ],
+  "source": {
+   "doc": "livret-2026",
+   "pageStart": 32,
+   "pageEnd": 36
+  }
+ },
+ {
+  "id": "histoire",
+  "part": "Partie 4 · Histoire, géographie et culture",
+  "title": "Principales périodes et personnages",
+  "keyPoints": [
+   "14 juillet 1789 : prise de la Bastille, début de la Révolution.",
+   "1848 : abolition de l'esclavage ; 1881-1882 : école gratuite, laïque et obligatoire.",
+   "18 juin 1940 : appel du général de Gaulle ; 8 mai 1945 : fin de la guerre en Europe.",
+   "1958 : Constitution de la Ve République ; 1981 : abolition de la peine de mort."
+  ],
+  "linkedQuestionIds": [
+   "q-027",
+   "q-033",
+   "q-070",
+   "q-106",
+   "q-126",
+   "q-130",
+   "q-133",
+   "q-134",
+   "q-135",
+   "q-137",
+   "q-139",
+   "q-140",
+   "q-141",
+   "q-142",
+   "q-143",
+   "q-144",
+   "q-146",
+   "q-147",
+   "q-148",
+   "q-149",
+   "q-152",
+   "q-153",
+   "q-154",
+   "q-155",
+   "q-157",
+   "q-158",
+   "q-159",
+   "q-160",
+   "q-161",
+   "q-165",
+   "q-166",
+   "q-167",
+   "q-168",
+   "q-171",
+   "q-174",
+   "q-182",
+   "q-187"
+  ],
+  "source": {
+   "doc": "livret-2026",
+   "pageStart": 38,
+   "pageEnd": 48
+  }
+ },
+ {
+  "id": "geographie",
+  "part": "Partie 4 · Histoire, géographie et culture",
+  "title": "Territoire et géographie",
+  "keyPoints": [
+   "La France compte 68,6 millions d'habitants en 2025.",
+   "Le Mont-Blanc (4 810 m) est la plus haute montagne de France et d'Europe.",
+   "La Seine traverse Paris ; le Rhône traverse Lyon."
+  ],
+  "linkedQuestionIds": [
+   "q-163",
+   "q-175",
+   "q-181",
+   "q-194",
+   "q-197",
+   "q-198",
+   "q-199",
+   "q-200",
+   "q-201",
+   "q-202",
+   "q-205",
+   "q-206",
+   "q-208",
+   "q-209",
+   "q-210",
+   "q-214",
+   "q-215"
+  ],
+  "source": {
+   "doc": "livret-2026",
+   "pageStart": 49,
+   "pageEnd": 52
+  }
+ },
+ {
+  "id": "culture",
+  "part": "Partie 4 · Histoire, géographie et culture",
+  "title": "La culture et le patrimoine",
+  "keyPoints": [
+   "La Joconde est au Louvre ; la tour Eiffel date de l'Exposition universelle de 1889.",
+   "Grands noms : Victor Hugo, Molière, Monet, Rodin, Debussy, Marie Curie.",
+   "Le 1er mai est la fête du Travail ; les Journées du patrimoine ont lieu en septembre."
+  ],
+  "linkedQuestionIds": [
+   "q-136",
+   "q-169",
+   "q-170",
+   "q-173",
+   "q-176",
+   "q-177",
+   "q-178",
+   "q-179",
+   "q-180",
+   "q-183",
+   "q-184",
+   "q-185",
+   "q-186",
+   "q-188",
+   "q-189",
+   "q-190",
+   "q-191",
+   "q-192",
+   "q-193",
+   "q-196",
+   "c-007"
+  ],
+  "source": {
+   "doc": "livret-2026",
+   "pageStart": 53,
+   "pageEnd": 60
+  }
+ },
+ {
+  "id": "vie-quotidienne",
+  "part": "Partie 5 · Vivre dans la société française",
+  "title": "La vie quotidienne",
+  "keyPoints": [
+   "Le locataire peut peindre ses murs ; pour d'autres travaux, il demande l'accord du propriétaire.",
+   "Tous les résidents doivent être inscrits à l'Assurance Maladie ; la carte Vitale justifie ces droits.",
+   "Numéros d'urgence : 15 SAMU, 17 police, 18 pompiers, 112 européen, 3919 violences conjugales."
+  ],
+  "linkedQuestionIds": [
+   "q-012",
+   "q-113",
+   "q-114",
+   "q-120",
+   "q-121",
+   "q-217",
+   "q-219",
+   "q-220",
+   "q-223",
+   "q-224",
+   "q-229",
+   "q-231",
+   "q-232",
+   "q-233",
+   "q-234",
+   "q-235",
+   "c-011",
+   "c-014",
+   "c-017",
+   "c-018",
+   "c-020"
+  ],
+  "source": {
+   "doc": "livret-2026",
+   "pageStart": 62,
+   "pageEnd": 69
+  }
+ },
+ {
+  "id": "travail",
+  "part": "Partie 5 · Vivre dans la société française",
+  "title": "Travailler en France",
+  "keyPoints": [
+   "La durée légale du travail est de 35 heures par semaine ; le SMIC est le salaire horaire minimum.",
+   "Le conseil de prud'hommes juge les litiges entre employeur et salarié.",
+   "Chacun peut créer son entreprise, sans avoir besoin d'être français."
+  ],
+  "linkedQuestionIds": [
+   "q-002",
+   "q-237",
+   "q-238",
+   "q-239",
+   "q-240",
+   "q-242",
+   "q-243",
+   "q-244",
+   "q-245",
+   "q-246",
+   "c-015"
+  ],
+  "source": {
+   "doc": "livret-2026",
+   "pageStart": 70,
+   "pageEnd": 72
+  }
+ },
+ {
+  "id": "vie-familiale",
+  "part": "Partie 5 · Vivre dans la société française",
+  "title": "La vie familiale",
+  "keyPoints": [
+   "Seul le mariage civil en mairie est reconnu par la loi ; la polygamie est interdite.",
+   "Une naissance se déclare à l'état civil dans les 5 jours.",
+   "L'instruction est obligatoire de 3 à 16 ans ; les châtiments corporels sont interdits."
+  ],
+  "linkedQuestionIds": [
+   "q-047",
+   "q-112",
+   "q-116",
+   "q-129",
+   "q-216",
+   "q-218",
+   "q-221",
+   "q-222",
+   "q-225",
+   "q-226",
+   "q-228",
+   "q-241",
+   "q-247",
+   "q-248",
+   "q-249",
+   "q-250",
+   "q-251",
+   "q-252",
+   "q-253",
+   "q-254",
+   "q-255",
+   "q-256",
+   "q-257",
+   "q-258",
+   "q-259",
+   "c-012",
+   "c-019"
+  ],
+  "source": {
+   "doc": "livret-2026",
+   "pageStart": 73,
+   "pageEnd": 76
+  }
+ }
+]

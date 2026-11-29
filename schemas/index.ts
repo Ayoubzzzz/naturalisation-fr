@@ -26,13 +26,39 @@ export const QuestionSource = z.object({
   page: z.number().int().positive(),
 });
 
-/** What backs an answer, explanation or chapter claim. */
-export const SourceRef = z.object({
+/** What backs an answer, explanation or chapter claim: a page of one of the official PDFs… */
+export const PdfSourceRef = z.object({
   doc: SourceDoc,
   page: z.number().int().positive(),
   section: z.string().optional(),
   quote: z.string().min(1).max(400), // short verbatim excerpt, for review
 });
+
+/** Official websites a source may point to (laws, Constitution, public services). */
+export const OFFICIAL_HOSTS = [
+  "legifrance.gouv.fr",
+  "conseil-constitutionnel.fr",
+  "service-public.gouv.fr",
+  "vie-publique.fr",
+  "elysee.fr",
+  "interieur.gouv.fr",
+  "education.gouv.fr",
+  "europa.eu",
+] as const;
+
+/** …or a page of an official website. */
+export const WebSourceRef = z.object({
+  url: z
+    .string()
+    .url()
+    .refine((u) => OFFICIAL_HOSTS.some((h) => new URL(u).hostname === h || new URL(u).hostname.endsWith(`.${h}`)), {
+      message: `must be on an official site (${OFFICIAL_HOSTS.join(", ")})`,
+    }),
+  title: z.string().min(3),
+  section: z.string().optional(),
+});
+
+export const SourceRef = z.union([PdfSourceRef, WebSourceRef]);
 
 export const QuestionType = z.enum(["knowledge", "situation"]);
 export const Origin = z.enum(["official", "custom"]);
@@ -75,9 +101,10 @@ export const Question = z
     questionSource: QuestionSource.optional(), // required when origin is official
     sources: z.array(SourceRef),
     origin: Origin,
-    needs_review: z.boolean(),
+    needs_review: z.boolean(), // true = draft, shown with an "à vérifier" note
     reviewedAt: isoDate.nullable(),
     updatedAt: isoDate,
+    reviewNote: z.string().optional(), // for the reviewer only, never shown in the app
   })
   .superRefine((q, ctx) => {
     if (new Set(q.choices).size !== 4) ctx.addIssue({ code: "custom", message: "choices must be distinct" });

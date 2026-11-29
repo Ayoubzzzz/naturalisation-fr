@@ -9,7 +9,7 @@ import { useProgress } from "@/lib/storage";
 import { fmt } from "@/lib/text";
 import type { StudyItem } from "@/lib/types";
 import { ChoiceList } from "./ChoiceList";
-import { PendingNotice, Sources, TypeTag } from "./bits";
+import { DraftNote, PendingNotice, Sources, TypeTag } from "./bits";
 
 type Mode = "due" | "wrong" | "chapter";
 type Session = { ids: string[]; index: number; done: number };
@@ -238,8 +238,15 @@ function PracticeCard({ item, themeLabel, onRate, onNext }: { item: StudyItem; t
       ) : (
         <div role="status" className="mt-4">
           <p className={`text-lg font-bold ${ok ? "text-ok" : "text-bad"}`}>{ok ? t.practice.correct : t.practice.incorrect}</p>
-          {item.explanation && <p className="mt-1">{item.explanation}</p>}
+          {!ok && <p className="mt-1 font-semibold">{fmt(t.practice.answerWas, { answer: item.choices[item.correctIndex]! })}</p>}
+          {item.explanation && (
+            <div className="mt-3 rounded-lg bg-accent-soft p-3">
+              <p className="font-semibold">{t.practice.why}</p>
+              <p>{item.explanation}</p>
+            </div>
+          )}
           <Sources sources={item.sources} />
+          {item.draft && <DraftNote compact={false} />}
           {nextButton}
         </div>
       )}

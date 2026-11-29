@@ -4,7 +4,7 @@ import type { Blueprint, StudyItem, ThemeId } from "../lib/types.ts";
 
 const THEMES: ThemeId[] = ["principes-valeurs", "institutions", "droits-devoirs", "histoire-geo-culture", "vivre-en-france"];
 const item = (id: string, theme: ThemeId, type: "knowledge" | "situation" = "knowledge"): StudyItem => ({
-  id, theme, type, question: `Q ${id}`, origin: "custom", status: "reviewed",
+  id, theme, type, question: `Q ${id}`, origin: "custom", status: "answered", draft: false,
   choices: ["ok", "a", "b", "c"], correctIndex: 0, explanation: "", sources: [],
 });
 const pool = THEMES.flatMap((th) => Array.from({ length: 10 }, (_, i) => item(`${th}-${i}`, th)));
@@ -14,9 +14,10 @@ const blueprint: Blueprint = {
 };
 
 describe("examReadiness", () => {
-  it("refuses without a blueprint or with an unverified one", () => {
+  it("refuses without a blueprint, and flags an unverified blueprint or draft answers", () => {
     expect(examReadiness(null, pool)).toEqual({ ready: false, reason: "no-blueprint" });
-    expect(examReadiness({ ...blueprint, needs_review: true }, pool)).toEqual({ ready: false, reason: "blueprint-unverified" });
+    expect(examReadiness({ ...blueprint, needs_review: true }, pool)).toEqual({ ready: true, draft: true });
+    expect(examReadiness(blueprint, [...pool, { ...pool[0]!, id: "d", draft: true } as StudyItem])).toEqual({ ready: true, draft: true });
   });
 
   it("lists every theme/type the reviewed pool can't fill", () => {
@@ -29,7 +30,7 @@ describe("examReadiness", () => {
   });
 
   it("is ready when every cell is filled", () => {
-    expect(examReadiness(blueprint, pool)).toEqual({ ready: true });
+    expect(examReadiness(blueprint, pool)).toEqual({ ready: true, draft: false });
   });
 });
 

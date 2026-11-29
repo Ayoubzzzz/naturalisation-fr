@@ -34,7 +34,9 @@ export default function Home() {
         </h2>
         <ul className="list-disc pl-6">
           <li>{fmt(t.home.statusOfficial, { n: s.official })}</li>
-          <li>{fmt(t.home.statusReviewed, { n: s.reviewed })}</li>
+          <li>
+            {fmt(t.home.statusReviewed, { n: s.answered })} ({fmt(t.home.statusVerified, { n: s.verified })})
+          </li>
           <li>{fmt(t.home.statusChapters, { n: s.chapters })}</li>
         </ul>
         <p className="mt-2 text-muted">{t.home.statusNote}</p>

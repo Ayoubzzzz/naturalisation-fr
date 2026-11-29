@@ -1,0 +1,42 @@
+[
+  {
+    "doc": "questions-2025-12",
+    "file": "questions-naturalisation.pdf",
+    "url": "https://www.immigration.interieur.gouv.fr/sites/dgef/files/medias/documents/2026-01/examen-civique-naturalisation-questions-de-connaissance-20251212.pdf",
+    "pageUrl": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+    "sha256": "482f5d9f91f0fd33e0726800022c66bd6bac6f8edadd0a2492820a7b5eb2bed6",
+    "bytes": 324368,
+    "publishedLabel": "Publié le 12/01/2026",
+    "checkedAt": "2026-11-29"
+  },
+  {
+    "doc": "livret-2026",
+    "file": "livret-du-citoyen-2026.pdf",
+    "url": "https://www.immigration.interieur.gouv.fr/sites/dgef/files/medias/documents/2026-07/LIVRET%20DU%20CITOYEN%202026_0.pdf",
+    "pageUrl": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/livret-du-citoyen.html",
+    "sha256": "064327e3b784f7731d718a830dcc838ca7d9290fe3485620d79dcbae368a0a6e",
+    "bytes": 18144067,
+    "publishedLabel": "Version PDF de juillet 2026 (page mise à jour le 16/07/2026)",
+    "checkedAt": "2026-11-29"
+  },
+  {
+    "doc": "arrete-livret-2026",
+    "file": "arrete-livret-du-citoyen-2026.pdf",
+    "url": "https://www.immigration.interieur.gouv.fr/sites/dgef/files/medias/documents/2026-07/INTV2612527A-Arr%C3%AAt%C3%A9-Livret-du-citoyen.pdf",
+    "pageUrl": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/livret-du-citoyen.html",
+    "sha256": "c71ae002d3499121dc381dc3bb64441ce03b88febe946bdc9a8ae71f5daaf0aa",
+    "bytes": 23882,
+    "publishedLabel": "Arrêté portant approbation du livret du citoyen (INTV2612527A)",
+    "checkedAt": "2026-11-29"
+  },
+  {
+    "doc": "charte",
+    "file": "charte-droits-devoirs.pdf",
+    "url": "https://www.immigration.interieur.gouv.fr/sites/dgef/files/2025-04/Charte-des-droits-et-devoirs-du-citoyen-francais.pdf",
+    "pageUrl": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/charte-des-droits-et-devoirs-du-citoyen-francais.html",
+    "sha256": "6223c742c585379158eb8f31c386a9cf9b0fe64d09180e69f8602cc1f2fa1680",
+    "bytes": 2848058,
+    "publishedLabel": "Publié le 12/01/2026",
+    "checkedAt": "2026-11-29"
+  }
+]

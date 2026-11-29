@@ -1,0 +1,12 @@
+[
+ {
+  "id": "n-1",
+  "date": "2026-01-01",
+  "title": "Actualité factice",
+  "summary": "Résumé test.",
+  "officialUrl": "https://example.org/",
+  "affects": [
+   "livret-2026"
+  ]
+ }
+]

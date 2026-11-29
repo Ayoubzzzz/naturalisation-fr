@@ -1,0 +1,1252 @@
+[
+ {
+  "id": "c-001",
+  "theme": "principes-valeurs",
+  "type": "knowledge",
+  "question": "Question de test n°1 (données factices)",
+  "choices": [
+   "Bonne réponse",
+   "Mauvaise réponse A1",
+   "Mauvaise réponse B1",
+   "Mauvaise réponse C1"
+  ],
+  "correctIndex": 0,
+  "explanation": "Explication de test.",
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 1,
+    "quote": "Citation de test"
+   }
+  ],
+  "origin": "custom",
+  "needs_review": false,
+  "reviewedAt": "2026-11-29T00:00:00.000Z",
+  "updatedAt": "2026-11-29T00:00:00.000Z"
+ },
+ {
+  "id": "c-002",
+  "theme": "principes-valeurs",
+  "type": "knowledge",
+  "question": "Question de test n°2 (données factices)",
+  "choices": [
+   "Bonne réponse",
+   "Mauvaise réponse A2",
+   "Mauvaise réponse B2",
+   "Mauvaise réponse C2"
+  ],
+  "correctIndex": 0,
+  "explanation": "Explication de test.",
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 1,
+    "quote": "Citation de test"
+   }
+  ],
+  "origin": "custom",
+  "needs_review": false,
+  "reviewedAt": "2026-11-29T00:00:00.000Z",
+  "updatedAt": "2026-11-29T00:00:00.000Z"
+ },
+ {
+  "id": "c-003",
+  "theme": "principes-valeurs",
+  "type": "knowledge",
+  "question": "Question de test n°3 (données factices)",
+  "choices": [
+   "Bonne réponse",
+   "Mauvaise réponse A3",
+   "Mauvaise réponse B3",
+   "Mauvaise réponse C3"
+  ],
+  "correctIndex": 0,
+  "explanation": "Explication de test.",
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 1,
+    "quote": "Citation de test"
+   }
+  ],
+  "origin": "custom",
+  "needs_review": false,
+  "reviewedAt": "2026-11-29T00:00:00.000Z",
+  "updatedAt": "2026-11-29T00:00:00.000Z"
+ },
+ {
+  "id": "c-004",
+  "theme": "principes-valeurs",
+  "type": "knowledge",
+  "question": "Question de test n°4 (données factices)",
+  "choices": [
+   "Bonne réponse",
+   "Mauvaise réponse A4",
+   "Mauvaise réponse B4",
+   "Mauvaise réponse C4"
+  ],
+  "correctIndex": 0,
+  "explanation": "Explication de test.",
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 1,
+    "quote": "Citation de test"
+   }
+  ],
+  "origin": "custom",
+  "needs_review": false,
+  "reviewedAt": "2026-11-29T00:00:00.000Z",
+  "updatedAt": "2026-11-29T00:00:00.000Z"
+ },
+ {
+  "id": "c-005",
+  "theme": "principes-valeurs",
+  "type": "knowledge",
+  "question": "Question de test n°5 (données factices)",
+  "choices": [
+   "Bonne réponse",
+   "Mauvaise réponse A5",
+   "Mauvaise réponse B5",
+   "Mauvaise réponse C5"
+  ],
+  "correctIndex": 0,
+  "explanation": "Explication de test.",
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 1,
+    "quote": "Citation de test"
+   }
+  ],
+  "origin": "custom",
+  "needs_review": false,
+  "reviewedAt": "2026-11-29T00:00:00.000Z",
+  "updatedAt": "2026-11-29T00:00:00.000Z"
+ },
+ {
+  "id": "c-006",
+  "theme": "principes-valeurs",
+  "type": "knowledge",
+  "question": "Question de test n°6 (données factices)",
+  "choices": [
+   "Bonne réponse",
+   "Mauvaise réponse A6",
+   "Mauvaise réponse B6",
+   "Mauvaise réponse C6"
+  ],
+  "correctIndex": 0,
+  "explanation": "Explication de test.",
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 1,
+    "quote": "Citation de test"
+   }
+  ],
+  "origin": "custom",
+  "needs_review": false,
+  "reviewedAt": "2026-11-29T00:00:00.000Z",
+  "updatedAt": "2026-11-29T00:00:00.000Z"
+ },
+ {
+  "id": "c-007",
+  "theme": "principes-valeurs",
+  "type": "knowledge",
+  "question": "Question de test n°7 (données factices)",
+  "choices": [
+   "Bonne réponse",
+   "Mauvaise réponse A7",
+   "Mauvaise réponse B7",
+   "Mauvaise réponse C7"
+  ],
+  "correctIndex": 0,
+  "explanation": "Explication de test.",
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 1,
+    "quote": "Citation de test"
+   }
+  ],
+  "origin": "custom",
+  "needs_review": false,
+  "reviewedAt": "2026-11-29T00:00:00.000Z",
+  "updatedAt": "2026-11-29T00:00:00.000Z"
+ },
+ {
+  "id": "c-008",
+  "theme": "principes-valeurs",
+  "type": "knowledge",
+  "question": "Question de test n°8 (données factices)",
+  "choices": [
+   "Bonne réponse",
+   "Mauvaise réponse A8",
+   "Mauvaise réponse B8",
+   "Mauvaise réponse C8"
+  ],
+  "correctIndex": 0,
+  "explanation": "Explication de test.",
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 1,
+    "quote": "Citation de test"
+   }
+  ],
+  "origin": "custom",
+  "needs_review": false,
+  "reviewedAt": "2026-11-29T00:00:00.000Z",
+  "updatedAt": "2026-11-29T00:00:00.000Z"
+ },
+ {
+  "id": "c-009",
+  "theme": "principes-valeurs",
+  "type": "knowledge",
+  "question": "Question de test n°9 (données factices)",
+  "choices": [
+   "Bonne réponse",
+   "Mauvaise réponse A9",
+   "Mauvaise réponse B9",
+   "Mauvaise réponse C9"
+  ],
+  "correctIndex": 0,
+  "explanation": "Explication de test.",
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 1,
+    "quote": "Citation de test"
+   }
+  ],
+  "origin": "custom",
+  "needs_review": false,
+  "reviewedAt": "2026-11-29T00:00:00.000Z",
+  "updatedAt": "2026-11-29T00:00:00.000Z"
+ },
+ {
+  "id": "c-010",
+  "theme": "principes-valeurs",
+  "type": "knowledge",
+  "question": "Question de test n°10 (données factices)",
+  "choices": [
+   "Bonne réponse",
+   "Mauvaise réponse A10",
+   "Mauvaise réponse B10",
+   "Mauvaise réponse C10"
+  ],
+  "correctIndex": 0,
+  "explanation": "Explication de test.",
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 1,
+    "quote": "Citation de test"
+   }
+  ],
+  "origin": "custom",
+  "needs_review": false,
+  "reviewedAt": "2026-11-29T00:00:00.000Z",
+  "updatedAt": "2026-11-29T00:00:00.000Z"
+ },
+ {
+  "id": "c-011",
+  "theme": "institutions",
+  "type": "knowledge",
+  "question": "Question de test n°11 (données factices)",
+  "choices": [
+   "Bonne réponse",
+   "Mauvaise réponse A11",
+   "Mauvaise réponse B11",
+   "Mauvaise réponse C11"
+  ],
+  "correctIndex": 0,
+  "explanation": "Explication de test.",
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 1,
+    "quote": "Citation de test"
+   }
+  ],
+  "origin": "custom",
+  "needs_review": false,
+  "reviewedAt": "2026-11-29T00:00:00.000Z",
+  "updatedAt": "2026-11-29T00:00:00.000Z"
+ },
+ {
+  "id": "c-012",
+  "theme": "institutions",
+  "type": "knowledge",
+  "question": "Question de test n°12 (données factices)",
+  "choices": [
+   "Bonne réponse",
+   "Mauvaise réponse A12",
+   "Mauvaise réponse B12",
+   "Mauvaise réponse C12"
+  ],
+  "correctIndex": 0,
+  "explanation": "Explication de test.",
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 1,
+    "quote": "Citation de test"
+   }
+  ],
+  "origin": "custom",
+  "needs_review": false,
+  "reviewedAt": "2026-11-29T00:00:00.000Z",
+  "updatedAt": "2026-11-29T00:00:00.000Z"
+ },
+ {
+  "id": "c-013",
+  "theme": "institutions",
+  "type": "knowledge",
+  "question": "Question de test n°13 (données factices)",
+  "choices": [
+   "Bonne réponse",
+   "Mauvaise réponse A13",
+   "Mauvaise réponse B13",
+   "Mauvaise réponse C13"
+  ],
+  "correctIndex": 0,
+  "explanation": "Explication de test.",
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 1,
+    "quote": "Citation de test"
+   }
+  ],
+  "origin": "custom",
+  "needs_review": false,
+  "reviewedAt": "2026-11-29T00:00:00.000Z",
+  "updatedAt": "2026-11-29T00:00:00.000Z"
+ },
+ {
+  "id": "c-014",
+  "theme": "institutions",
+  "type": "knowledge",
+  "question": "Question de test n°14 (données factices)",
+  "choices": [
+   "Bonne réponse",
+   "Mauvaise réponse A14",
+   "Mauvaise réponse B14",
+   "Mauvaise réponse C14"
+  ],
+  "correctIndex": 0,
+  "explanation": "Explication de test.",
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 1,
+    "quote": "Citation de test"
+   }
+  ],
+  "origin": "custom",
+  "needs_review": false,
+  "reviewedAt": "2026-11-29T00:00:00.000Z",
+  "updatedAt": "2026-11-29T00:00:00.000Z"
+ },
+ {
+  "id": "c-015",
+  "theme": "institutions",
+  "type": "knowledge",
+  "question": "Question de test n°15 (données factices)",
+  "choices": [
+   "Bonne réponse",
+   "Mauvaise réponse A15",
+   "Mauvaise réponse B15",
+   "Mauvaise réponse C15"
+  ],
+  "correctIndex": 0,
+  "explanation": "Explication de test.",
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 1,
+    "quote": "Citation de test"
+   }
+  ],
+  "origin": "custom",
+  "needs_review": false,
+  "reviewedAt": "2026-11-29T00:00:00.000Z",
+  "updatedAt": "2026-11-29T00:00:00.000Z"
+ },
+ {
+  "id": "c-016",
+  "theme": "institutions",
+  "type": "knowledge",
+  "question": "Question de test n°16 (données factices)",
+  "choices": [
+   "Bonne réponse",
+   "Mauvaise réponse A16",
+   "Mauvaise réponse B16",
+   "Mauvaise réponse C16"
+  ],
+  "correctIndex": 0,
+  "explanation": "Explication de test.",
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 1,
+    "quote": "Citation de test"
+   }
+  ],
+  "origin": "custom",
+  "needs_review": false,
+  "reviewedAt": "2026-11-29T00:00:00.000Z",
+  "updatedAt": "2026-11-29T00:00:00.000Z"
+ },
+ {
+  "id": "c-017",
+  "theme": "institutions",
+  "type": "knowledge",
+  "question": "Question de test n°17 (données factices)",
+  "choices": [
+   "Bonne réponse",
+   "Mauvaise réponse A17",
+   "Mauvaise réponse B17",
+   "Mauvaise réponse C17"
+  ],
+  "correctIndex": 0,
+  "explanation": "Explication de test.",
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 1,
+    "quote": "Citation de test"
+   }
+  ],
+  "origin": "custom",
+  "needs_review": false,
+  "reviewedAt": "2026-11-29T00:00:00.000Z",
+  "updatedAt": "2026-11-29T00:00:00.000Z"
+ },
+ {
+  "id": "c-018",
+  "theme": "institutions",
+  "type": "knowledge",
+  "question": "Question de test n°18 (données factices)",
+  "choices": [
+   "Bonne réponse",
+   "Mauvaise réponse A18",
+   "Mauvaise réponse B18",
+   "Mauvaise réponse C18"
+  ],
+  "correctIndex": 0,
+  "explanation": "Explication de test.",
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 1,
+    "quote": "Citation de test"
+   }
+  ],
+  "origin": "custom",
+  "needs_review": false,
+  "reviewedAt": "2026-11-29T00:00:00.000Z",
+  "updatedAt": "2026-11-29T00:00:00.000Z"
+ },
+ {
+  "id": "c-019",
+  "theme": "institutions",
+  "type": "knowledge",
+  "question": "Question de test n°19 (données factices)",
+  "choices": [
+   "Bonne réponse",
+   "Mauvaise réponse A19",
+   "Mauvaise réponse B19",
+   "Mauvaise réponse C19"
+  ],
+  "correctIndex": 0,
+  "explanation": "Explication de test.",
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 1,
+    "quote": "Citation de test"
+   }
+  ],
+  "origin": "custom",
+  "needs_review": false,
+  "reviewedAt": "2026-11-29T00:00:00.000Z",
+  "updatedAt": "2026-11-29T00:00:00.000Z"
+ },
+ {
+  "id": "c-020",
+  "theme": "institutions",
+  "type": "knowledge",
+  "question": "Question de test n°20 (données factices)",
+  "choices": [
+   "Bonne réponse",
+   "Mauvaise réponse A20",
+   "Mauvaise réponse B20",
+   "Mauvaise réponse C20"
+  ],
+  "correctIndex": 0,
+  "explanation": "Explication de test.",
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 1,
+    "quote": "Citation de test"
+   }
+  ],
+  "origin": "custom",
+  "needs_review": false,
+  "reviewedAt": "2026-11-29T00:00:00.000Z",
+  "updatedAt": "2026-11-29T00:00:00.000Z"
+ },
+ {
+  "id": "c-021",
+  "theme": "droits-devoirs",
+  "type": "knowledge",
+  "question": "Question de test n°21 (données factices)",
+  "choices": [
+   "Bonne réponse",
+   "Mauvaise réponse A21",
+   "Mauvaise réponse B21",
+   "Mauvaise réponse C21"
+  ],
+  "correctIndex": 0,
+  "explanation": "Explication de test.",
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 1,
+    "quote": "Citation de test"
+   }
+  ],
+  "origin": "custom",
+  "needs_review": false,
+  "reviewedAt": "2026-11-29T00:00:00.000Z",
+  "updatedAt": "2026-11-29T00:00:00.000Z"
+ },
+ {
+  "id": "c-022",
+  "theme": "droits-devoirs",
+  "type": "knowledge",
+  "question": "Question de test n°22 (données factices)",
+  "choices": [
+   "Bonne réponse",
+   "Mauvaise réponse A22",
+   "Mauvaise réponse B22",
+   "Mauvaise réponse C22"
+  ],
+  "correctIndex": 0,
+  "explanation": "Explication de test.",
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 1,
+    "quote": "Citation de test"
+   }
+  ],
+  "origin": "custom",
+  "needs_review": false,
+  "reviewedAt": "2026-11-29T00:00:00.000Z",
+  "updatedAt": "2026-11-29T00:00:00.000Z"
+ },
+ {
+  "id": "c-023",
+  "theme": "droits-devoirs",
+  "type": "knowledge",
+  "question": "Question de test n°23 (données factices)",
+  "choices": [
+   "Bonne réponse",
+   "Mauvaise réponse A23",
+   "Mauvaise réponse B23",
+   "Mauvaise réponse C23"
+  ],
+  "correctIndex": 0,
+  "explanation": "Explication de test.",
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 1,
+    "quote": "Citation de test"
+   }
+  ],
+  "origin": "custom",
+  "needs_review": false,
+  "reviewedAt": "2026-11-29T00:00:00.000Z",
+  "updatedAt": "2026-11-29T00:00:00.000Z"
+ },
+ {
+  "id": "c-024",
+  "theme": "droits-devoirs",
+  "type": "knowledge",
+  "question": "Question de test n°24 (données factices)",
+  "choices": [
+   "Bonne réponse",
+   "Mauvaise réponse A24",
+   "Mauvaise réponse B24",
+   "Mauvaise réponse C24"
+  ],
+  "correctIndex": 0,
+  "explanation": "Explication de test.",
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 1,
+    "quote": "Citation de test"
+   }
+  ],
+  "origin": "custom",
+  "needs_review": false,
+  "reviewedAt": "2026-11-29T00:00:00.000Z",
+  "updatedAt": "2026-11-29T00:00:00.000Z"
+ },
+ {
+  "id": "c-025",
+  "theme": "droits-devoirs",
+  "type": "knowledge",
+  "question": "Question de test n°25 (données factices)",
+  "choices": [
+   "Bonne réponse",
+   "Mauvaise réponse A25",
+   "Mauvaise réponse B25",
+   "Mauvaise réponse C25"
+  ],
+  "correctIndex": 0,
+  "explanation": "Explication de test.",
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 1,
+    "quote": "Citation de test"
+   }
+  ],
+  "origin": "custom",
+  "needs_review": false,
+  "reviewedAt": "2026-11-29T00:00:00.000Z",
+  "updatedAt": "2026-11-29T00:00:00.000Z"
+ },
+ {
+  "id": "c-026",
+  "theme": "droits-devoirs",
+  "type": "knowledge",
+  "question": "Question de test n°26 (données factices)",
+  "choices": [
+   "Bonne réponse",
+   "Mauvaise réponse A26",
+   "Mauvaise réponse B26",
+   "Mauvaise réponse C26"
+  ],
+  "correctIndex": 0,
+  "explanation": "Explication de test.",
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 1,
+    "quote": "Citation de test"
+   }
+  ],
+  "origin": "custom",
+  "needs_review": false,
+  "reviewedAt": "2026-11-29T00:00:00.000Z",
+  "updatedAt": "2026-11-29T00:00:00.000Z"
+ },
+ {
+  "id": "c-027",
+  "theme": "droits-devoirs",
+  "type": "knowledge",
+  "question": "Question de test n°27 (données factices)",
+  "choices": [
+   "Bonne réponse",
+   "Mauvaise réponse A27",
+   "Mauvaise réponse B27",
+   "Mauvaise réponse C27"
+  ],
+  "correctIndex": 0,
+  "explanation": "Explication de test.",
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 1,
+    "quote": "Citation de test"
+   }
+  ],
+  "origin": "custom",
+  "needs_review": false,
+  "reviewedAt": "2026-11-29T00:00:00.000Z",
+  "updatedAt": "2026-11-29T00:00:00.000Z"
+ },
+ {
+  "id": "c-028",
+  "theme": "droits-devoirs",
+  "type": "knowledge",
+  "question": "Question de test n°28 (données factices)",
+  "choices": [
+   "Bonne réponse",
+   "Mauvaise réponse A28",
+   "Mauvaise réponse B28",
+   "Mauvaise réponse C28"
+  ],
+  "correctIndex": 0,
+  "explanation": "Explication de test.",
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 1,
+    "quote": "Citation de test"
+   }
+  ],
+  "origin": "custom",
+  "needs_review": false,
+  "reviewedAt": "2026-11-29T00:00:00.000Z",
+  "updatedAt": "2026-11-29T00:00:00.000Z"
+ },
+ {
+  "id": "c-029",
+  "theme": "droits-devoirs",
+  "type": "knowledge",
+  "question": "Question de test n°29 (données factices)",
+  "choices": [
+   "Bonne réponse",
+   "Mauvaise réponse A29",
+   "Mauvaise réponse B29",
+   "Mauvaise réponse C29"
+  ],
+  "correctIndex": 0,
+  "explanation": "Explication de test.",
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 1,
+    "quote": "Citation de test"
+   }
+  ],
+  "origin": "custom",
+  "needs_review": false,
+  "reviewedAt": "2026-11-29T00:00:00.000Z",
+  "updatedAt": "2026-11-29T00:00:00.000Z"
+ },
+ {
+  "id": "c-030",
+  "theme": "droits-devoirs",
+  "type": "knowledge",
+  "question": "Question de test n°30 (données factices)",
+  "choices": [
+   "Bonne réponse",
+   "Mauvaise réponse A30",
+   "Mauvaise réponse B30",
+   "Mauvaise réponse C30"
+  ],
+  "correctIndex": 0,
+  "explanation": "Explication de test.",
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 1,
+    "quote": "Citation de test"
+   }
+  ],
+  "origin": "custom",
+  "needs_review": false,
+  "reviewedAt": "2026-11-29T00:00:00.000Z",
+  "updatedAt": "2026-11-29T00:00:00.000Z"
+ },
+ {
+  "id": "c-031",
+  "theme": "histoire-geo-culture",
+  "type": "knowledge",
+  "question": "Question de test n°31 (données factices)",
+  "choices": [
+   "Bonne réponse",
+   "Mauvaise réponse A31",
+   "Mauvaise réponse B31",
+   "Mauvaise réponse C31"
+  ],
+  "correctIndex": 0,
+  "explanation": "Explication de test.",
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 1,
+    "quote": "Citation de test"
+   }
+  ],
+  "origin": "custom",
+  "needs_review": false,
+  "reviewedAt": "2026-11-29T00:00:00.000Z",
+  "updatedAt": "2026-11-29T00:00:00.000Z"
+ },
+ {
+  "id": "c-032",
+  "theme": "histoire-geo-culture",
+  "type": "knowledge",
+  "question": "Question de test n°32 (données factices)",
+  "choices": [
+   "Bonne réponse",
+   "Mauvaise réponse A32",
+   "Mauvaise réponse B32",
+   "Mauvaise réponse C32"
+  ],
+  "correctIndex": 0,
+  "explanation": "Explication de test.",
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 1,
+    "quote": "Citation de test"
+   }
+  ],
+  "origin": "custom",
+  "needs_review": false,
+  "reviewedAt": "2026-11-29T00:00:00.000Z",
+  "updatedAt": "2026-11-29T00:00:00.000Z"
+ },
+ {
+  "id": "c-033",
+  "theme": "histoire-geo-culture",
+  "type": "knowledge",
+  "question": "Question de test n°33 (données factices)",
+  "choices": [
+   "Bonne réponse",
+   "Mauvaise réponse A33",
+   "Mauvaise réponse B33",
+   "Mauvaise réponse C33"
+  ],
+  "correctIndex": 0,
+  "explanation": "Explication de test.",
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 1,
+    "quote": "Citation de test"
+   }
+  ],
+  "origin": "custom",
+  "needs_review": false,
+  "reviewedAt": "2026-11-29T00:00:00.000Z",
+  "updatedAt": "2026-11-29T00:00:00.000Z"
+ },
+ {
+  "id": "c-034",
+  "theme": "histoire-geo-culture",
+  "type": "knowledge",
+  "question": "Question de test n°34 (données factices)",
+  "choices": [
+   "Bonne réponse",
+   "Mauvaise réponse A34",
+   "Mauvaise réponse B34",
+   "Mauvaise réponse C34"
+  ],
+  "correctIndex": 0,
+  "explanation": "Explication de test.",
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 1,
+    "quote": "Citation de test"
+   }
+  ],
+  "origin": "custom",
+  "needs_review": false,
+  "reviewedAt": "2026-11-29T00:00:00.000Z",
+  "updatedAt": "2026-11-29T00:00:00.000Z"
+ },
+ {
+  "id": "c-035",
+  "theme": "histoire-geo-culture",
+  "type": "knowledge",
+  "question": "Question de test n°35 (données factices)",
+  "choices": [
+   "Bonne réponse",
+   "Mauvaise réponse A35",
+   "Mauvaise réponse B35",
+   "Mauvaise réponse C35"
+  ],
+  "correctIndex": 0,
+  "explanation": "Explication de test.",
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 1,
+    "quote": "Citation de test"
+   }
+  ],
+  "origin": "custom",
+  "needs_review": false,
+  "reviewedAt": "2026-11-29T00:00:00.000Z",
+  "updatedAt": "2026-11-29T00:00:00.000Z"
+ },
+ {
+  "id": "c-036",
+  "theme": "histoire-geo-culture",
+  "type": "knowledge",
+  "question": "Question de test n°36 (données factices)",
+  "choices": [
+   "Bonne réponse",
+   "Mauvaise réponse A36",
+   "Mauvaise réponse B36",
+   "Mauvaise réponse C36"
+  ],
+  "correctIndex": 0,
+  "explanation": "Explication de test.",
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 1,
+    "quote": "Citation de test"
+   }
+  ],
+  "origin": "custom",
+  "needs_review": false,
+  "reviewedAt": "2026-11-29T00:00:00.000Z",
+  "updatedAt": "2026-11-29T00:00:00.000Z"
+ },
+ {
+  "id": "c-037",
+  "theme": "histoire-geo-culture",
+  "type": "knowledge",
+  "question": "Question de test n°37 (données factices)",
+  "choices": [
+   "Bonne réponse",
+   "Mauvaise réponse A37",
+   "Mauvaise réponse B37",
+   "Mauvaise réponse C37"
+  ],
+  "correctIndex": 0,
+  "explanation": "Explication de test.",
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 1,
+    "quote": "Citation de test"
+   }
+  ],
+  "origin": "custom",
+  "needs_review": false,
+  "reviewedAt": "2026-11-29T00:00:00.000Z",
+  "updatedAt": "2026-11-29T00:00:00.000Z"
+ },
+ {
+  "id": "c-038",
+  "theme": "histoire-geo-culture",
+  "type": "knowledge",
+  "question": "Question de test n°38 (données factices)",
+  "choices": [
+   "Bonne réponse",
+   "Mauvaise réponse A38",
+   "Mauvaise réponse B38",
+   "Mauvaise réponse C38"
+  ],
+  "correctIndex": 0,
+  "explanation": "Explication de test.",
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 1,
+    "quote": "Citation de test"
+   }
+  ],
+  "origin": "custom",
+  "needs_review": false,
+  "reviewedAt": "2026-11-29T00:00:00.000Z",
+  "updatedAt": "2026-11-29T00:00:00.000Z"
+ },
+ {
+  "id": "c-039",
+  "theme": "histoire-geo-culture",
+  "type": "knowledge",
+  "question": "Question de test n°39 (données factices)",
+  "choices": [
+   "Bonne réponse",
+   "Mauvaise réponse A39",
+   "Mauvaise réponse B39",
+   "Mauvaise réponse C39"
+  ],
+  "correctIndex": 0,
+  "explanation": "Explication de test.",
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 1,
+    "quote": "Citation de test"
+   }
+  ],
+  "origin": "custom",
+  "needs_review": false,
+  "reviewedAt": "2026-11-29T00:00:00.000Z",
+  "updatedAt": "2026-11-29T00:00:00.000Z"
+ },
+ {
+  "id": "c-040",
+  "theme": "histoire-geo-culture",
+  "type": "knowledge",
+  "question": "Question de test n°40 (données factices)",
+  "choices": [
+   "Bonne réponse",
+   "Mauvaise réponse A40",
+   "Mauvaise réponse B40",
+   "Mauvaise réponse C40"
+  ],
+  "correctIndex": 0,
+  "explanation": "Explication de test.",
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 1,
+    "quote": "Citation de test"
+   }
+  ],
+  "origin": "custom",
+  "needs_review": false,
+  "reviewedAt": "2026-11-29T00:00:00.000Z",
+  "updatedAt": "2026-11-29T00:00:00.000Z"
+ },
+ {
+  "id": "c-041",
+  "theme": "vivre-en-france",
+  "type": "knowledge",
+  "question": "Question de test n°41 (données factices)",
+  "choices": [
+   "Bonne réponse",
+   "Mauvaise réponse A41",
+   "Mauvaise réponse B41",
+   "Mauvaise réponse C41"
+  ],
+  "correctIndex": 0,
+  "explanation": "Explication de test.",
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 1,
+    "quote": "Citation de test"
+   }
+  ],
+  "origin": "custom",
+  "needs_review": false,
+  "reviewedAt": "2026-11-29T00:00:00.000Z",
+  "updatedAt": "2026-11-29T00:00:00.000Z"
+ },
+ {
+  "id": "c-042",
+  "theme": "vivre-en-france",
+  "type": "knowledge",
+  "question": "Question de test n°42 (données factices)",
+  "choices": [
+   "Bonne réponse",
+   "Mauvaise réponse A42",
+   "Mauvaise réponse B42",
+   "Mauvaise réponse C42"
+  ],
+  "correctIndex": 0,
+  "explanation": "Explication de test.",
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 1,
+    "quote": "Citation de test"
+   }
+  ],
+  "origin": "custom",
+  "needs_review": false,
+  "reviewedAt": "2026-11-29T00:00:00.000Z",
+  "updatedAt": "2026-11-29T00:00:00.000Z"
+ },
+ {
+  "id": "c-043",
+  "theme": "vivre-en-france",
+  "type": "knowledge",
+  "question": "Question de test n°43 (données factices)",
+  "choices": [
+   "Bonne réponse",
+   "Mauvaise réponse A43",
+   "Mauvaise réponse B43",
+   "Mauvaise réponse C43"
+  ],
+  "correctIndex": 0,
+  "explanation": "Explication de test.",
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 1,
+    "quote": "Citation de test"
+   }
+  ],
+  "origin": "custom",
+  "needs_review": false,
+  "reviewedAt": "2026-11-29T00:00:00.000Z",
+  "updatedAt": "2026-11-29T00:00:00.000Z"
+ },
+ {
+  "id": "c-044",
+  "theme": "vivre-en-france",
+  "type": "knowledge",
+  "question": "Question de test n°44 (données factices)",
+  "choices": [
+   "Bonne réponse",
+   "Mauvaise réponse A44",
+   "Mauvaise réponse B44",
+   "Mauvaise réponse C44"
+  ],
+  "correctIndex": 0,
+  "explanation": "Explication de test.",
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 1,
+    "quote": "Citation de test"
+   }
+  ],
+  "origin": "custom",
+  "needs_review": false,
+  "reviewedAt": "2026-11-29T00:00:00.000Z",
+  "updatedAt": "2026-11-29T00:00:00.000Z"
+ },
+ {
+  "id": "c-045",
+  "theme": "vivre-en-france",
+  "type": "knowledge",
+  "question": "Question de test n°45 (données factices)",
+  "choices": [
+   "Bonne réponse",
+   "Mauvaise réponse A45",
+   "Mauvaise réponse B45",
+   "Mauvaise réponse C45"
+  ],
+  "correctIndex": 0,
+  "explanation": "Explication de test.",
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 1,
+    "quote": "Citation de test"
+   }
+  ],
+  "origin": "custom",
+  "needs_review": false,
+  "reviewedAt": "2026-11-29T00:00:00.000Z",
+  "updatedAt": "2026-11-29T00:00:00.000Z"
+ },
+ {
+  "id": "c-046",
+  "theme": "vivre-en-france",
+  "type": "knowledge",
+  "question": "Question de test n°46 (données factices)",
+  "choices": [
+   "Bonne réponse",
+   "Mauvaise réponse A46",
+   "Mauvaise réponse B46",
+   "Mauvaise réponse C46"
+  ],
+  "correctIndex": 0,
+  "explanation": "Explication de test.",
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 1,
+    "quote": "Citation de test"
+   }
+  ],
+  "origin": "custom",
+  "needs_review": false,
+  "reviewedAt": "2026-11-29T00:00:00.000Z",
+  "updatedAt": "2026-11-29T00:00:00.000Z"
+ },
+ {
+  "id": "c-047",
+  "theme": "vivre-en-france",
+  "type": "knowledge",
+  "question": "Question de test n°47 (données factices)",
+  "choices": [
+   "Bonne réponse",
+   "Mauvaise réponse A47",
+   "Mauvaise réponse B47",
+   "Mauvaise réponse C47"
+  ],
+  "correctIndex": 0,
+  "explanation": "Explication de test.",
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 1,
+    "quote": "Citation de test"
+   }
+  ],
+  "origin": "custom",
+  "needs_review": false,
+  "reviewedAt": "2026-11-29T00:00:00.000Z",
+  "updatedAt": "2026-11-29T00:00:00.000Z"
+ },
+ {
+  "id": "c-048",
+  "theme": "vivre-en-france",
+  "type": "knowledge",
+  "question": "Question de test n°48 (données factices)",
+  "choices": [
+   "Bonne réponse",
+   "Mauvaise réponse A48",
+   "Mauvaise réponse B48",
+   "Mauvaise réponse C48"
+  ],
+  "correctIndex": 0,
+  "explanation": "Explication de test.",
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 1,
+    "quote": "Citation de test"
+   }
+  ],
+  "origin": "custom",
+  "needs_review": false,
+  "reviewedAt": "2026-11-29T00:00:00.000Z",
+  "updatedAt": "2026-11-29T00:00:00.000Z"
+ },
+ {
+  "id": "c-049",
+  "theme": "vivre-en-france",
+  "type": "knowledge",
+  "question": "Question de test n°49 (données factices)",
+  "choices": [
+   "Bonne réponse",
+   "Mauvaise réponse A49",
+   "Mauvaise réponse B49",
+   "Mauvaise réponse C49"
+  ],
+  "correctIndex": 0,
+  "explanation": "Explication de test.",
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 1,
+    "quote": "Citation de test"
+   }
+  ],
+  "origin": "custom",
+  "needs_review": false,
+  "reviewedAt": "2026-11-29T00:00:00.000Z",
+  "updatedAt": "2026-11-29T00:00:00.000Z"
+ },
+ {
+  "id": "c-050",
+  "theme": "vivre-en-france",
+  "type": "knowledge",
+  "question": "Question de test n°50 (données factices)",
+  "choices": [
+   "Bonne réponse",
+   "Mauvaise réponse A50",
+   "Mauvaise réponse B50",
+   "Mauvaise réponse C50"
+  ],
+  "correctIndex": 0,
+  "explanation": "Explication de test.",
+  "sources": [
+   {
+    "doc": "livret-2026",
+    "page": 1,
+    "quote": "Citation de test"
+   }
+  ],
+  "origin": "custom",
+  "needs_review": false,
+  "reviewedAt": "2026-11-29T00:00:00.000Z",
+  "updatedAt": "2026-11-29T00:00:00.000Z"
+ }
+]

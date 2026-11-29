@@ -1,0 +1,51 @@
+{
+ "source": {
+  "doc": "questions-2025-12",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+ },
+ "extractedAt": "2026-11-29T00:00:00.000Z",
+ "count": 3,
+ "questions": [
+  {
+   "id": "q-001",
+   "theme": "principes-valeurs",
+   "type": "knowledge",
+   "question": "Question officielle factice 1 ?",
+   "questionSource": {
+    "doc": "questions-2025-12",
+    "page": 1
+   },
+   "origin": "official",
+   "needs_review": true,
+   "extractedAt": "2026-11-29T00:00:00.000Z"
+  },
+  {
+   "id": "q-002",
+   "theme": "institutions",
+   "type": "knowledge",
+   "question": "Question officielle factice 2 ?",
+   "questionSource": {
+    "doc": "questions-2025-12",
+    "page": 1
+   },
+   "origin": "official",
+   "needs_review": true,
+   "extractedAt": "2026-11-29T00:00:00.000Z"
+  },
+  {
+   "id": "q-003",
+   "theme": "droits-devoirs",
+   "type": "knowledge",
+   "question": "Question officielle factice 3 ?",
+   "questionSource": {
+    "doc": "questions-2025-12",
+    "page": 1
+   },
+   "origin": "official",
+   "needs_review": true,
+   "extractedAt": "2026-11-29T00:00:00.000Z"
+  }
+ ],
+ "transcribed": [],
+ "unparsed": []
+}

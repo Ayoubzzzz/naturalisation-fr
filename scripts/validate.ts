@@ -2,7 +2,7 @@
 import { readFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { z } from "zod";
-import { ExamBlueprint, InterviewPrompt, LivretIndex, NewsEntry, Question, RawQuestionFile, SourcesManifest } from "../schemas/index.ts";
+import { ExamBlueprint, InterviewPrompt, LivretIndex, Marseillaise, NewsEntry, Question, RawQuestionFile, SourcesManifest } from "../schemas/index.ts";
 
 const checks: [string, z.ZodTypeAny][] = [
   ["content/sources.json", SourcesManifest],
@@ -12,6 +12,7 @@ const checks: [string, z.ZodTypeAny][] = [
   ["content/interview/prompts.json", z.array(InterviewPrompt)],
   ["content/news/news.json", z.array(NewsEntry)],
   ["content/livret/index.json", LivretIndex],
+  ["content/marseillaise.json", Marseillaise],
 ];
 
 let failed = 0;

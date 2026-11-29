@@ -89,3 +89,27 @@ test("about: progress can be erased", async ({ page }) => {
   await page.getByRole("button", { name: "Oui" }).click();
   await expect(page.getByText("Votre progression a été effacée.")).toBeVisible();
 });
+
+test("marseillaise: steps work and recall scores the refrain", async ({ page }) => {
+  await page.goto("/marseillaise/");
+  await expect(page.getByRole("heading", { name: "Apprendre La Marseillaise" })).toBeVisible();
+  await expect(page.getByText("Allons enfants de la Patrie,")).toBeVisible();
+  await page.getByLabel("Partie à apprendre").selectOption({ label: "Refrain" });
+
+  await page.getByRole("tab", { name: /Compléter/ }).click();
+  const blanks = page.getByRole("textbox");
+  expect(await blanks.count()).toBeGreaterThan(0);
+  await blanks.first().fill("zzz");
+  await page.getByRole("button", { name: "Vérifier" }).click();
+  await expect(page.getByRole("status")).toContainText("mots justes");
+
+  await page.getByRole("tab", { name: /Remettre dans l'ordre/ }).click();
+  await page.getByRole("button", { name: "Vérifier" }).click();
+  await expect(page.getByRole("status")).toContainText("Pas encore");
+
+  await page.getByRole("tab", { name: /De mémoire/ }).click();
+  await page.getByLabel("Votre texte").fill("Aux armes citoyens, formez vos bataillons, marchons marchons, qu'un sang impur abreuve nos sillons");
+  await page.getByRole("button", { name: "Vérifier" }).click();
+  await expect(page.getByRole("status")).toContainText("par cœur");
+  await expect(page.getByRole("tab", { name: /De mémoire/ })).toContainText("✓");
+});

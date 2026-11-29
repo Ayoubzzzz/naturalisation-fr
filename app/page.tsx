@@ -8,6 +8,7 @@ const CARDS = [
   { href: "/entrainement/", title: t.nav.practice, text: t.home.cards.practice },
   { href: "/questions/", title: t.nav.questions, text: t.home.cards.questions },
   { href: "/livret/", title: t.nav.livret, text: t.home.cards.livret },
+  { href: "/marseillaise/", title: t.nav.marseillaise, text: t.home.cards.marseillaise },
   { href: "/entretien/", title: t.nav.interview, text: t.home.cards.interview },
   { href: "/actualites/", title: t.nav.news, text: t.home.cards.news },
 ];

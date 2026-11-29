@@ -23,9 +23,9 @@
     "intro": "L'examen civique (mention naturalisation) comporte 40 questions à choix multiple en 45 minutes. Il faut 32 bonnes réponses sur 40 pour réussir. Ce site vous aide aussi à préparer l'entretien en préfecture.",
     "statusTitle": "Où en est le contenu ?",
     "statusOfficial": "{n} questions officielles de connaissance",
-    "statusReviewed": "{n} réponses vérifiées avec leur source",
+    "statusReviewed": "{n} questions avec réponse et explication",
     "statusChapters": "{n} chapitres du Livret 2026",
-    "statusNote": "Nous n'inventons aucune réponse : chaque réponse est vérifiée dans un document officiel avant d'apparaître sur le site.",
+    "statusNote": "Chaque réponse est expliquée et renvoie à sa source officielle (Livret du citoyen 2026, Constitution…). Les réponses marquées « à vérifier » sont en cours de relecture.",
     "cards": {
       "exam": "Passez un examen blanc chronométré, dans les conditions réelles.",
       "practice": "Révisez par thème. Les questions difficiles reviennent plus souvent.",
@@ -33,7 +33,8 @@
       "livret": "Lisez le Livret du citoyen 2026, chapitre par chapitre.",
       "interview": "Préparez les questions habituelles de l'entretien d'assimilation.",
       "news": "Suivez les changements officiels (nouveaux textes, nouvelles listes)."
-    }
+    },
+    "statusVerified": "dont {n} déjà vérifiées"
   },
   "pending": {
     "badge": "Réponse en cours de vérification",
@@ -49,7 +50,7 @@
     "intro": "40 questions, 45 minutes, 32 bonnes réponses pour réussir. Vous pouvez revenir sur une question avant de terminer.",
     "notReadyTitle": "L'examen blanc n'est pas encore disponible",
     "noBlueprint": "La répartition officielle des questions (par thème et par type) n'est pas encore intégrée. Elle doit venir du texte officiel qui fixe le déroulement de l'examen.",
-    "blueprintUnverified": "La répartition des questions par thème n'a pas encore été vérifiée dans le texte officiel.",
+    
     "notEnough": "Il n'y a pas encore assez de questions vérifiées pour composer un examen conforme :",
     "shortfall": "{theme} ({type}) : {available} sur {needed}",
     "meanwhile": "En attendant, vous pouvez vous entraîner sur les questions officielles.",
@@ -80,7 +81,8 @@
     "sources": "Sources",
     "again": "Nouvel examen",
     "history": "Vos derniers examens",
-    "historyEmpty": "Aucun examen pour l'instant."
+    "historyEmpty": "Aucun examen pour l'instant.",
+    "draftNote": "Certaines réponses et la répartition des questions par thème sont encore en cours de vérification."
   },
   "practice": {
     "title": "Entraînement",
@@ -111,11 +113,13 @@
     "statSeen": "{n} questions vues",
     "statDue": "{n} à revoir aujourd'hui",
     "statWrong": "{n} erreurs à retravailler",
-    "progressOf": "Question {n} sur {total}"
+    "progressOf": "Question {n} sur {total}",
+    "why": "Pourquoi ?",
+    "answerWas": "La bonne réponse : {answer}"
   },
   "questions": {
     "title": "Questions officielles de connaissance",
-    "intro": "Liste publiée par le Ministère de l'Intérieur (version du 12 décembre 2025). Le libellé est repris mot pour mot.",
+    "intro": "Liste publiée par le Ministère de l'Intérieur (version du 12 décembre 2025). Le libellé est repris mot pour mot. Chaque question a sa réponse expliquée, avec la source.",
     "search": "Rechercher une question",
     "count": "{n} questions",
     "showAnswer": "Voir la réponse",
@@ -177,5 +181,9 @@
   "notFound": {
     "title": "Page introuvable",
     "back": "Retour à l'accueil"
+  },
+  "draft": {
+    "badge": "À vérifier",
+    "explain": "Cette réponse a été rédigée à partir des sources officielles mais n'a pas encore été relue. En cas de doute, la source officielle fait foi."
   }
 }

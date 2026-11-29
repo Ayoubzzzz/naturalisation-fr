@@ -54,7 +54,7 @@ test("exam is keyboard-operable", async ({ page }) => {
 
 test("practice: wrong answer goes to 'Mes erreurs'", async ({ page }) => {
   await page.goto("/entrainement/");
-  await page.getByLabel("Thème").selectOption("institutions");
+  await page.getByLabel("Thème").selectOption("histoire-geo-culture"); // no pending fixture question here
   await page.getByLabel("Nombre de questions").selectOption("5");
   await page.getByRole("button", { name: "Commencer" }).click();
   await page.getByRole("radio", { name: /Mauvaise réponse A/ }).check();

@@ -10,7 +10,7 @@ export const metadata: Metadata = { title: t.exam.title };
 
 export default function ExamPage() {
   const blueprint = getBlueprint();
-  const items = getStudyItems().filter((i) => i.status === "reviewed");
+  const items = getStudyItems().filter((i) => i.status === "answered");
   const readiness = examReadiness(blueprint, items);
   const themeLabels = Object.fromEntries(themes.map((th) => [th.id, th.label]));
   return (
@@ -18,7 +18,10 @@ export default function ExamPage() {
       <h1 className="h1">{t.exam.title}</h1>
       <p className="lead">{t.exam.intro}</p>
       {readiness.ready && blueprint ? (
-        <ExamSimulator blueprint={blueprint} items={items} themeLabels={themeLabels} />
+        <>
+          {readiness.draft && <p className="mb-4 text-muted"><span className="badge-pending mr-2">{t.draft.badge}</span>{t.exam.draftNote}</p>}
+          <ExamSimulator blueprint={blueprint} items={items} themeLabels={themeLabels} />
+        </>
       ) : (
         <section className="card border-warn" aria-labelledby="indispo">
           <h2 id="indispo" className="mb-2 text-xl font-bold">
@@ -26,8 +29,7 @@ export default function ExamPage() {
           </h2>
           {readiness.ready ? null : readiness.reason === "no-blueprint" ? (
             <p>{t.exam.noBlueprint}</p>
-          ) : readiness.reason === "blueprint-unverified" ? (
-            <p>{t.exam.blueprintUnverified}</p>
+
           ) : (
             <>
               <p>{t.exam.notEnough}</p>

@@ -9,28 +9,45 @@ Next.js (App Router) + TypeScript + Tailwind, exported as a fully static site to
 (`output: "export"`), so it can be hosted for free on Cloudflare Pages. French UI, strings in
 `i18n/fr.json`. Progress is kept only in the browser (localStorage). No cookies, no tracking.
 
-| Page | Path | Shows content when… |
+| Page | Path | Shows |
 |---|---|---|
-| Examen blanc (40 Q, 45 min, 32 to pass) | `/examen/` | `content/exam-blueprint.json` exists with `needs_review: false` **and** enough reviewed questions fill every theme/type of its mix |
-| Entraînement (SM-2 spaced repetition, "Mes erreurs") | `/entrainement/` | always: reviewed questions are MCQ; unreviewed official ones are self-assessment cards with no answer |
-| Questions officielles | `/questions/` | always (the 258 official questions; an answer only once reviewed) |
-| Livret du citoyen | `/livret/`, `/livret/<id>/` | `content/livret/index.json` lists chapters |
-| Entretien | `/entretien/` | `content/interview/prompts.json` (drafts show a "en cours de relecture" badge) |
+| Examen blanc (40 Q, 45 min, 32 to pass) | `/examen/` | a full exam once `content/exam-blueprint.json` exists and every theme/type of its mix has enough answered questions; a "à vérifier" note while the mix or any answer is a draft |
+| Entraînement (SM-2 spaced repetition, "Mes erreurs") | `/entrainement/` | QCM with "Pourquoi ?" (explanation + sources) after each answer |
+| Questions officielles | `/questions/` | the 258 official questions with their answer and explanation |
+| Livret du citoyen | `/livret/`, `/livret/<id>/` | revision sheets per chapter, with page numbers and "test me" |
+| Entretien | `/entretien/` | `content/interview/prompts.json` |
 | Actualités | `/actualites/` | `content/news/news.json` |
 
-The app never shows an answer that isn't in `content/questions/questions.json` with
-`needs_review: false`. Until then the question appears with "Réponse en cours de vérification".
+Answers come from `content/questions/questions.json`. An entry with `needs_review: true` is a
+draft written by Claude from the Livret du citoyen 2026: it is shown with an "À vérifier" badge.
+Once a person has checked it, set `needs_review: false` and `reviewedAt`.
+
+## Drafted content (scripts/drafts)
+
+The answers, explanations, situation questions, exam mix and Livret sheets are generated from
+Python files you can read and edit:
+
+- `t1_principes.py` … `t5_vivre.py`: one line per official question (correct answer, 3 wrong
+  ones, explanation, Livret page + verbatim quote). `reviewNote` flags points to double-check.
+- `situations.py`: custom situation questions (`c-001`…, `origin: "custom"`).
+- `build.py`: writes `questions.json` and `exam-blueprint.json`. Entries already checked
+  (`needs_review: false`) are kept as they are.
+- `livret.py`: writes `content/livret/` from the chapters list and the cited explanations.
+
+```
+python3 scripts/drafts/build.py && python3 scripts/drafts/livret.py && npm run validate
+```
+
+The Livret 2026 PDF has no text layer; quotes were read with OCR (tesseract, French), so a quote
+can contain an OCR slip. The exam mix is from memory of the arrêté du 10 octobre 2025
+(Légifrance JORFTEXT000052381620) and stays `needs_review: true` until checked.
 
 ## Adding reviewed content
 
-- **An answer**: add an entry to `content/questions/questions.json` with the same `id` as in
-  `raw.json`, the official wording copied verbatim, 4 `choices`, `correctIndex`, `explanation`,
-  at least one `sources` entry `{ doc: "livret-2026", page, quote }`, `needs_review: false`
-  and `reviewedAt`. `npm run validate` refuses a reviewed entry without a source.
-- **A situation question**: same file, id `c-001`…, `type: "situation"`, `origin: "custom"`.
-- **The exam mix**: `content/exam-blueprint.json` (per theme and type, from the official text).
-- **A Livret chapter**: add `{ id, part, title, keyPoints, linkedQuestionIds, source: { doc: "livret-2026", pageStart, pageEnd } }`
-  to `content/livret/index.json`, and its text to `content/livret/<id>.md`.
+- **Checking an answer**: in `content/questions/questions.json`, fix what's wrong, then set
+  `needs_review: false` and `reviewedAt`. `npm run validate` refuses a checked entry without a source.
+- **A situation question**: add it to `scripts/drafts/situations.py` (or directly to the JSON).
+- **A Livret chapter**: add it to `CHAPTERS` in `scripts/drafts/livret.py`.
 
 ## Structure
 

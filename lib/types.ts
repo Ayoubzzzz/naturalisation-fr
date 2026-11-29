@@ -12,9 +12,9 @@ export type Chapter = z.infer<typeof LivretChapter>;
 export type SourceLink = { label: string; url: string; quote?: string };
 
 /**
- * One item the app can study. "reviewed" items come from content/questions/questions.json
- * with needs_review: false. "pending" items are official questions whose answer is not
- * reviewed yet: the app shows the wording but never an answer.
+ * One item the app can study. "answered" items come from content/questions/questions.json;
+ * `draft` is true while their needs_review is true (the app then shows an "à vérifier" note).
+ * "pending" items are official questions with no answer written yet.
  */
 export type StudyItem = {
   id: string;
@@ -24,8 +24,8 @@ export type StudyItem = {
   origin: "official" | "custom";
   questionLink?: SourceLink;
 } & (
-  | { status: "reviewed"; choices: string[]; correctIndex: number; explanation: string; sources: SourceLink[] }
+  | { status: "answered"; draft: boolean; choices: string[]; correctIndex: number; explanation: string; sources: SourceLink[] }
   | { status: "pending" }
 );
 
-export type ReviewedItem = Extract<StudyItem, { status: "reviewed" }>;
+export type AnsweredItem = Extract<StudyItem, { status: "answered" }>;

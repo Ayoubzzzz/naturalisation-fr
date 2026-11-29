@@ -29,6 +29,15 @@ export function PendingNotice({ compact = false }: { compact?: boolean }) {
   );
 }
 
+export function DraftNote({ compact = true }: { compact?: boolean }) {
+  return (
+    <p className="mt-2 text-sm text-muted">
+      <span className="badge-pending mr-2">{t.draft.badge}</span>
+      {!compact && t.draft.explain}
+    </p>
+  );
+}
+
 export function TypeTag({ type }: { type: "knowledge" | "situation" }) {
   return (
     <span className="rounded-md bg-accent-soft px-2 py-0.5 text-sm font-medium text-accent">

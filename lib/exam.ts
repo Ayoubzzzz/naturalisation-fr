@@ -1,36 +1,35 @@
-import type { Blueprint, ReviewedItem, StudyItem, ThemeId } from "./types.ts";
+import type { AnsweredItem, Blueprint, StudyItem, ThemeId } from "./types.ts";
 import { rng, shuffle } from "./rng.ts";
 
 export type Shortfall = { theme: ThemeId; type: "knowledge" | "situation"; needed: number; available: number };
 
 export type Readiness =
-  | { ready: true }
+  | { ready: true; draft: boolean } // draft: the blueprint or some questions still need checking
   | { ready: false; reason: "no-blueprint" }
-  | { ready: false; reason: "blueprint-unverified" }
   | { ready: false; reason: "not-enough-questions"; shortfalls: Shortfall[] };
 
-/** Row 13: the simulator refuses to start unless the reviewed pool fills a verified blueprint. */
+/** Row 13: the simulator refuses to start unless answered questions fill every cell of the blueprint. */
 export function examReadiness(blueprint: Blueprint | null, items: readonly StudyItem[]): Readiness {
   if (!blueprint) return { ready: false, reason: "no-blueprint" };
-  if (blueprint.needs_review) return { ready: false, reason: "blueprint-unverified" };
   const shortfalls: Shortfall[] = [];
   for (const m of blueprint.mix) {
-    const available = items.filter((q) => q.status === "reviewed" && q.theme === m.theme && q.type === m.type).length;
+    const available = items.filter((q) => q.status === "answered" && q.theme === m.theme && q.type === m.type).length;
     if (available < m.count) shortfalls.push({ theme: m.theme, type: m.type, needed: m.count, available });
   }
-  return shortfalls.length ? { ready: false, reason: "not-enough-questions", shortfalls } : { ready: true };
+  if (shortfalls.length) return { ready: false, reason: "not-enough-questions", shortfalls };
+  return { ready: true, draft: blueprint.needs_review || items.some((q) => q.status === "answered" && q.draft) };
 }
 
 /** A question as shown in the exam: choices shuffled, with the correct index remapped. */
-export type ExamQuestion = ReviewedItem & { order: number[] }; // order[displayIndex] = original index
+export type ExamQuestion = AnsweredItem & { order: number[] }; // order[displayIndex] = original index
 
 export function drawExam(blueprint: Blueprint, items: readonly StudyItem[], seed: number): ExamQuestion[] {
   const r = examReadiness(blueprint, items);
   if (!r.ready) throw new Error(`exam not ready: ${r.reason}`);
   const rand = rng(seed);
-  const picked: ReviewedItem[] = [];
+  const picked: AnsweredItem[] = [];
   for (const m of blueprint.mix) {
-    const pool = items.filter((q): q is ReviewedItem => q.status === "reviewed" && q.theme === m.theme && q.type === m.type);
+    const pool = items.filter((q): q is AnsweredItem => q.status === "answered" && q.theme === m.theme && q.type === m.type);
     picked.push(...shuffle(pool, rand).slice(0, m.count));
   }
   return shuffle(picked, rand).map((q) => ({ ...q, order: shuffle([0, 1, 2, 3], rand) }));

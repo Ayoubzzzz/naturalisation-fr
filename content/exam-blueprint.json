@@ -1,0 +1,54 @@
+{
+ "total": 40,
+ "passMark": 32,
+ "durationMinutes": 45,
+ "mix": [
+  {
+   "theme": "principes-valeurs",
+   "type": "knowledge",
+   "count": 6
+  },
+  {
+   "theme": "principes-valeurs",
+   "type": "situation",
+   "count": 5
+  },
+  {
+   "theme": "institutions",
+   "type": "knowledge",
+   "count": 6
+  },
+  {
+   "theme": "droits-devoirs",
+   "type": "knowledge",
+   "count": 6
+  },
+  {
+   "theme": "droits-devoirs",
+   "type": "situation",
+   "count": 5
+  },
+  {
+   "theme": "histoire-geo-culture",
+   "type": "knowledge",
+   "count": 8
+  },
+  {
+   "theme": "vivre-en-france",
+   "type": "knowledge",
+   "count": 2
+  },
+  {
+   "theme": "vivre-en-france",
+   "type": "situation",
+   "count": 2
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052381620",
+   "title": "Arrêté du 10 octobre 2025 (organisation de l'examen civique)"
+  }
+ ],
+ "needs_review": true
+}

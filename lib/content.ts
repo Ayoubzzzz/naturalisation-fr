@@ -52,15 +52,14 @@ export const docLabel = (doc: Doc) => DOC_LABEL[doc];
 let cache: StudyItem[] | null = null;
 
 /**
- * All study items: every official question (reviewed or not) + reviewed custom questions.
- * Only needs_review: false entries carry an answer. Duplicate official wordings are merged.
+ * All study items: every official question + custom (situation) questions.
+ * Entries of questions.json carry an answer; needs_review: true ones are drafts.
+ * Duplicate official wordings are merged.
  */
 export function getStudyItems(): StudyItem[] {
   if (cache && !process.env.NO_CONTENT_CACHE) return cache;
   const raw = load("questions/raw.json", RawQuestionFile);
-  const reviewed = new Map(
-    (load("questions/questions.json", z.array(Question)) ?? []).filter((q) => !q.needs_review).map((q) => [q.id, q]),
-  );
+  const reviewed = new Map((load("questions/questions.json", z.array(Question)) ?? []).map((q) => [q.id, q]));
   const items: StudyItem[] = [];
   const seen = new Set<string>();
   for (const r of raw?.questions ?? []) {
@@ -88,11 +87,16 @@ export function getStudyItems(): StudyItem[] {
 
 function answer(q: z.infer<typeof Question>) {
   return {
-    status: "reviewed" as const,
+    status: "answered" as const,
+    draft: q.needs_review,
     choices: q.choices,
     correctIndex: q.correctIndex,
     explanation: q.explanation,
-    sources: q.sources.map((s) => sourceLink(s.doc, s.page, { section: s.section, quote: s.quote })),
+    sources: q.sources.map((s) =>
+      "doc" in s
+        ? sourceLink(s.doc, s.page, { section: s.section, quote: s.quote })
+        : { label: s.section ? `${s.title} (${s.section})` : s.title, url: s.url },
+    ),
   };
 }
 
@@ -130,12 +134,13 @@ export function contentStatus() {
   const items = getStudyItems();
   const byTheme = THEMES.map((t) => {
     const its = items.filter((i) => i.theme === t.id);
-    return { ...t, total: its.length, reviewed: its.filter((i) => i.status === "reviewed").length };
+    return { ...t, total: its.length, answered: its.filter((i) => i.status === "answered").length };
   });
   return {
     official: items.filter((i) => i.origin === "official").length,
-    reviewed: items.filter((i) => i.status === "reviewed").length,
-    situation: items.filter((i) => i.type === "situation" && i.status === "reviewed").length,
+    answered: items.filter((i) => i.status === "answered").length,
+    verified: items.filter((i) => i.status === "answered" && !i.draft).length,
+    situation: items.filter((i) => i.type === "situation" && i.status === "answered").length,
     byTheme,
     chapters: getChapters().length,
     blueprint: getBlueprint(),

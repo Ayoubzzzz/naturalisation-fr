@@ -9,7 +9,7 @@ import { useProgress } from "@/lib/storage";
 import { fmt } from "@/lib/text";
 import type { Blueprint, StudyItem } from "@/lib/types";
 import { ChoiceList } from "./ChoiceList";
-import { Sources, TypeTag } from "./bits";
+import { DraftNote, Sources, TypeTag } from "./bits";
 
 type Phase =
   | { name: "intro" }
@@ -254,6 +254,7 @@ function Result({
                 </p>
               )}
               <Sources sources={q.sources} />
+              {q.draft && <DraftNote />}
             </li>
           );
         })}

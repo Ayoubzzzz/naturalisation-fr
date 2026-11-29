@@ -1,0 +1,27 @@
+{
+  "name": "naturalisation-fr",
+  "version": "1.0.0",
+  "description": "Préparation à l examen civique et à l entretien de naturalisation (non officiel)",
+  "scripts": {
+    "extract:questions": "tsx scripts/extract/questions.ts",
+    "validate": "tsx scripts/validate.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "pdfjs-dist": "^4.10.38",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  }
+}

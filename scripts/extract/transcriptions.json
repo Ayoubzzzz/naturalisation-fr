@@ -1,0 +1,82 @@
+{
+  "_comment": "Rows of the official PDF that have no text layer (their glyphs have no Unicode mapping). Typed by hand from the page rendered at 200 dpi on 2026-11-29. 'row' counts table rows from the top, header row = 1. Only valid for the file with this sha256.",
+  "doc": "questions-2025-12",
+  "sha256": "482f5d9f91f0fd33e0726800022c66bd6bac6f8edadd0a2492820a7b5eb2bed6",
+  "entries": [
+    {
+      "page": 1,
+      "row": 16,
+      "question": "Que signifie le mot “fraternité” dans la devise française ?"
+    },
+    {
+      "page": 1,
+      "row": 21,
+      "question": "Selon la Constitution, la France est une République…"
+    },
+    {
+      "page": 1,
+      "row": 25,
+      "question": "Selon le principe de laïcité, que signifie la neutralité de l’État ?"
+    },
+    {
+      "page": 4,
+      "row": 14,
+      "question": "Quel est le dernier État à avoir intégré l’Union Européenne en 2013 ?"
+    },
+    {
+      "page": 4,
+      "row": 20,
+      "question": "Les citoyens de l’Union européenne peuvent-ils voter aux élections locales dans un autre État de l’Union ?"
+    },
+    {
+      "page": 4,
+      "row": 25,
+      "question": "Quelle est la devise de l’Union européenne ?"
+    },
+    {
+      "page": 6,
+      "row": 8,
+      "question": "Qui peut être appelé à faire partie d’un jury d’assises en France ?"
+    },
+    {
+      "page": 7,
+      "row": 4,
+      "question": "Quel est l’objectif des lois scolaires de la IIIe République ?"
+    },
+    {
+      "page": 7,
+      "row": 6,
+      "question": "Pourquoi l’année 1958 est importante pour la France ?"
+    },
+    {
+      "page": 7,
+      "row": 8,
+      "question": "Simone Veil est une figure importante de l’histoire française. Elle a notamment :"
+    },
+    {
+      "page": 7,
+      "row": 18,
+      "question": "Qui a rendu l’école gratuite, laïque et obligatoire ?"
+    },
+    {
+      "page": 8,
+      "row": 7,
+      "question": "Quelle œuvre a été écrite par Victor Hugo ?"
+    },
+    {
+      "page": 9,
+      "row": 11,
+      "question": "Quelle mer se situe entre la France et l’Angleterre ?"
+    },
+    {
+      "page": 9,
+      "row": 17,
+      "question": "Quelle chaîne de montagnes est située entre la France et l’Espagne ?"
+    },
+    {
+      "page": 10,
+      "row": 17,
+      "question": "Qu’est-ce que le principe de confidentialité dans le domaine de la santé ?"
+    }
+  ]
+}
